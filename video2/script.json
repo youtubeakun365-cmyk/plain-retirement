@@ -1,0 +1,262 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Picture this.",
+   "It's January, and you open your Social Security statement.",
+   "A three point six percent raise!",
+   "You do the quick math in your head, and it feels like good news.",
+   "But then you look closer...",
+   "and Medicare quietly takes a bite out of it."
+  ]
+ },
+ {
+  "id": "intro",
+  "type": "F",
+  "clips": [
+   "7477605",
+   "6975457",
+   "5591299"
+  ],
+  "panel": {
+   "t": "The 2027 COLA: +3.6%",
+   "s": "What it really means for your check"
+  },
+  "text": [
+   "And this is where a lot of retirees get confused.",
+   "The headline says three point six percent.",
+   "But the number that actually lands in your bank account?",
+   "That's a different story.",
+   "So in this video, we're going to walk through exactly what this raise means for your check, step by step, with real numbers.",
+   "Welcome to Plain Retirement.",
+   "If you're on Social Security, or getting close, hit subscribe.",
+   "We keep it simple, and we keep it honest."
+  ]
+ },
+ {
+  "id": "cola",
+  "type": "A",
+  "text": [
+   "Let's start with the basics.",
+   "COLA stands for cost-of-living adjustment.",
+   "Every year, Social Security looks at how much prices went up, using an inflation measure called the CPI-W.",
+   "They compare the summer months of this year to the summer months of last year.",
+   "For 2027, prices rose enough to trigger a three point six percent increase.",
+   "That's bigger than last year's two point eight percent.",
+   "And it shows up in your January 2027 payment."
+  ]
+ },
+ {
+  "id": "checks",
+  "type": "A",
+  "text": [
+   "Now let's make it real.",
+   "If your check is fifteen hundred dollars a month, three point six percent adds fifty-four dollars.",
+   "If it's two thousand, you get seventy-two more.",
+   "And if it's three thousand, that's an extra one hundred and eight dollars a month.",
+   "Not bad, right?",
+   "But here's what most people don't realize.",
+   "That's the gross raise.",
+   "Not the take-home."
+  ]
+ },
+ {
+  "id": "partb",
+  "type": "F",
+  "clips": [
+   "8413541",
+   "8375706"
+  ],
+  "panel": {
+   "t": "Medicare Part B in 2027",
+   "l": [
+    "Premium: $202.90 \u2192 $209.40 a month",
+    "That's +$6.50 every month",
+    "Yearly deductible: $283 \u2192 $292"
+   ]
+  },
+  "text": [
+   "For most retirees on Medicare, the Part B premium comes straight out of your Social Security check, before you ever see it.",
+   "And for 2027, the standard Part B premium goes up, from two hundred two dollars and ninety cents, to two hundred nine dollars and forty cents a month.",
+   "That's six dollars and fifty cents more.",
+   "The yearly Part B deductible also rises, from two hundred eighty-three dollars to two hundred ninety-two."
+  ]
+ },
+ {
+  "id": "net",
+  "type": "A",
+  "text": [
+   "So let's go back to our two-thousand-dollar example.",
+   "Your raise is seventy-two dollars.",
+   "Medicare takes six fifty of it.",
+   "Your real raise is about sixty-five dollars and fifty cents a month.",
+   "Still a raise.",
+   "But it's smaller than the headline.",
+   "And for some people, the bite is a lot bigger than that."
+  ]
+ },
+ {
+  "id": "enough",
+  "type": "F",
+  "clips": [
+   "6970209",
+   "8439149"
+  ],
+  "panel": {
+   "t": "Now you might be thinking\u2026",
+   "s": "\"At least I'm getting ahead, right?\""
+  },
+  "text": [
+   "Now you might be thinking, okay, but at least I'm getting ahead, right?",
+   "Not exactly.",
+   "And this is important."
+  ]
+ },
+ {
+  "id": "treadmill",
+  "type": "A",
+  "text": [
+   "A COLA doesn't make you richer.",
+   "It's designed to help you keep up with prices that already went up.",
+   "Think of it like a treadmill.",
+   "The COLA keeps you from sliding backward.",
+   "It doesn't move you forward.",
+   "And if most of your money goes to rent, groceries and health care, your own costs may be rising faster than the average."
+  ]
+ },
+ {
+  "id": "four",
+  "type": "A",
+  "text": [
+   "So, before you plan around that three point six percent, here are four things that can quietly shrink it.",
+   "Let's walk through them one by one."
+  ]
+ },
+ {
+  "id": "step1",
+  "type": "A",
+  "text": [
+   "Step one.",
+   "Your Part D drug plan, or your Medicare Advantage plan.",
+   "These premiums are set by private insurers, and they change every year.",
+   "If your plan's premium is taken out of your Social Security check, any increase comes straight out of your raise.",
+   "Look at the Annual Notice of Change your plan mailed you this fall.",
+   "And if you're in a Medicare Advantage plan, you get one more chance to switch plans, between January first and March thirty-first."
+  ]
+ },
+ {
+  "id": "step2",
+  "type": "F",
+  "clips": [
+   "6963492",
+   "31250072",
+   "8123994",
+   "8124014",
+   "8719391"
+  ],
+  "panel": {
+   "t": "Step 2: IRMAA",
+   "s": "Higher income = higher Medicare premiums",
+   "l": [
+    "Based on your tax return from 2 years earlier",
+    "2027 premiums use your 2025 income",
+    "Income dropped? Ask SSA to update it (form SSA\u201144)"
+   ]
+  },
+  "text": [
+   "Step two.",
+   "IRMAA.",
+   "That stands for income-related monthly adjustment amount.",
+   "If your income is above a certain level, you pay more than the standard Part B premium, and more for Part D too.",
+   "And here's the tricky part.",
+   "Medicare looks at your tax return from two years earlier.",
+   "So your 2027 premium is based on your 2025 income.",
+   "A one-time event, like selling a house or a big IRA withdrawal, can push you over the line.",
+   "If your income dropped because you retired, you can ask Social Security to use your newer income, with a form called SSA forty-four."
+  ]
+ },
+ {
+  "id": "step3",
+  "type": "A",
+  "text": [
+   "Step three.",
+   "Taxes on your benefits.",
+   "Depending on your income, up to eighty-five percent of your Social Security can be taxable.",
+   "The income levels where this tax starts are twenty-five thousand dollars for single filers, and thirty-two thousand for married couples filing jointly.",
+   "And here's what most people don't realize.",
+   "Those limits have never been adjusted for inflation.",
+   "So as your check grows, more of it can become taxable.",
+   "One piece of good news: through 2028, people sixty-five and older can claim an extra senior deduction of up to six thousand dollars, which can lower the tax bill for many retirees."
+  ]
+ },
+ {
+  "id": "step4",
+  "type": "F",
+  "clips": [
+   "5466769",
+   "5981353",
+   "5466780"
+  ],
+  "panel": {
+   "t": "Step 4: Your tax withholding",
+   "s": "Choose 7%, 10%, 12% or 22% (form W-4V)"
+  },
+  "text": [
+   "Step four.",
+   "Your tax withholding.",
+   "If you have federal tax withheld from your Social Security, the amount is a percentage you chose: seven, ten, twelve, or twenty-two percent.",
+   "As your check goes up, the dollars withheld go up too.",
+   "That's not lost money.",
+   "It's going toward your tax bill.",
+   "But it does mean a little less shows up in your account each month.",
+   "You can change it anytime with form W-4V."
+  ]
+ },
+ {
+  "id": "notice",
+  "type": "A",
+  "text": [
+   "So how do you see your exact new amount?",
+   "Social Security mails a COLA notice in December.",
+   "And if you have a my Social Security account, you can also find it online, in the Message Center.",
+   "That notice shows your new benefit, your Medicare deductions, and the amount you'll actually be paid.",
+   "That last line is the only number that matters for your budget."
+  ]
+ },
+ {
+  "id": "recap",
+  "type": "A",
+  "text": [
+   "So let's summarize.",
+   "First, the 2027 COLA is three point six percent, starting with your January payment.",
+   "Second, Medicare Part B rises six dollars and fifty cents, to two hundred nine forty a month.",
+   "Third, check your drug plan or Advantage plan premium, and whether IRMAA applies to you.",
+   "Fourth, remember taxes and withholding.",
+   "And fifth, budget with your net payment, not the headline."
+  ]
+ },
+ {
+  "id": "outro",
+  "type": "F",
+  "clips": [
+   "8161471",
+   "7893131",
+   "8939290"
+  ],
+  "panel": {
+   "t": "Plan with the net,",
+   "s": "not the headline."
+  },
+  "text": [
+   "Because here's the truth most retirees learn eventually.",
+   "A raise you plan for is worth more than a raise that surprises you.",
+   "Now I'm curious.",
+   "How much did your check actually go up after Medicare?",
+   "Let me know in the comments.",
+   "It helps other viewers see what's real.",
+   "And if this video made your raise a little clearer, hit subscribe.",
+   "See you in the next one."
+  ]
+ }
+]

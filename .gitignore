@@ -1,0 +1,12 @@
+*.mp4
+*.wav
+*.mp3
+*.png
+*.jpg
+!thumbnail-*.jpg
+!logo/*
+!branding/*
+build/
+prev/
+broll/*.mp4
+node_modules/

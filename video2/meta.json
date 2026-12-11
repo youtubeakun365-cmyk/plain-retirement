@@ -1,0 +1,932 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Picture this.",
+   "It's January, and you open your Social Security statement.",
+   "A three point six percent raise!",
+   "You do the quick math in your head, and it feels like good news.",
+   "But then you look closer...",
+   "and Medicare quietly takes a bite out of it."
+  ],
+  "dur": 17.633333333333333,
+  "g0": 0,
+  "sents": [
+   {
+    "text": "Picture this.",
+    "cap": "Picture this.",
+    "start": 0.25,
+    "end": 1.317
+   },
+   {
+    "text": "It's January, and you open your Social Security statement.",
+    "cap": "It's January, and you open your Social Security statement.",
+    "start": 1.617,
+    "end": 5.542
+   },
+   {
+    "text": "A three point six percent raise!",
+    "cap": "A 3.6% raise!",
+    "start": 5.842,
+    "end": 7.954
+   },
+   {
+    "text": "You do the quick math in your head, and it feels like good news.",
+    "cap": "You do the quick math in your head, and it feels like good news.",
+    "start": 8.254,
+    "end": 11.987
+   },
+   {
+    "text": "But then you look closer...",
+    "cap": "But then you look closer...",
+    "start": 12.287,
+    "end": 13.93
+   },
+   {
+    "text": "and Medicare quietly takes a bite out of it.",
+    "cap": "and Medicare quietly takes a bite out of it.",
+    "start": 14.23,
+    "end": 16.982
+   }
+  ]
+ },
+ {
+  "id": "intro",
+  "type": "F",
+  "clips": [
+   "7477605",
+   "6975457",
+   "5591299"
+  ],
+  "panel": {
+   "t": "The 2027 COLA: +3.6%",
+   "s": "What it really means for your check"
+  },
+  "text": [
+   "And this is where a lot of retirees get confused.",
+   "The headline says three point six percent.",
+   "But the number that actually lands in your bank account?",
+   "That's a different story.",
+   "So in this video, we're going to walk through exactly what this raise means for your check, step by step, with real numbers.",
+   "Welcome to Plain Retirement.",
+   "If you're on Social Security, or getting close, hit subscribe.",
+   "We keep it simple, and we keep it honest."
+  ],
+  "dur": 29.8,
+  "g0": 17.633333333333333,
+  "sents": [
+   {
+    "text": "And this is where a lot of retirees get confused.",
+    "cap": "And this is where a lot of retirees get confused.",
+    "start": 0.25,
+    "end": 3.578
+   },
+   {
+    "text": "The headline says three point six percent.",
+    "cap": "The headline says 3.6%.",
+    "start": 3.878,
+    "end": 6.246
+   },
+   {
+    "text": "But the number that actually lands in your bank account?",
+    "cap": "But the number that actually lands in your bank account?",
+    "start": 6.546,
+    "end": 9.511
+   },
+   {
+    "text": "That's a different story.",
+    "cap": "That's a different story.",
+    "start": 9.811,
+    "end": 11.326
+   },
+   {
+    "text": "So in this video, we're going to walk through exactly what this raise means for your check, step by step, with real numbers.",
+    "cap": "So in this video, we're going to walk through exactly what this raise means for your check, step by step, with real numbers.",
+    "start": 11.626,
+    "end": 19.583
+   },
+   {
+    "text": "Welcome to Plain Retirement.",
+    "cap": "Welcome to Plain Retirement.",
+    "start": 19.883,
+    "end": 21.739
+   },
+   {
+    "text": "If you're on Social Security, or getting close, hit subscribe.",
+    "cap": "If you're on Social Security, or getting close, hit subscribe.",
+    "start": 22.039,
+    "end": 26.178
+   },
+   {
+    "text": "We keep it simple, and we keep it honest.",
+    "cap": "We keep it simple, and we keep it honest.",
+    "start": 26.478,
+    "end": 29.145
+   }
+  ]
+ },
+ {
+  "id": "cola",
+  "type": "A",
+  "text": [
+   "Let's start with the basics.",
+   "COLA stands for cost-of-living adjustment.",
+   "Every year, Social Security looks at how much prices went up, using an inflation measure called the CPI-W.",
+   "They compare the summer months of this year to the summer months of last year.",
+   "For 2027, prices rose enough to trigger a three point six percent increase.",
+   "That's bigger than last year's two point eight percent.",
+   "And it shows up in your January 2027 payment."
+  ],
+  "dur": 31.6,
+  "g0": 47.43333333333334,
+  "sents": [
+   {
+    "text": "Let's start with the basics.",
+    "cap": "Let's start with the basics.",
+    "start": 0.25,
+    "end": 1.957
+   },
+   {
+    "text": "COLA stands for cost-of-living adjustment.",
+    "cap": "COLA stands for cost-of-living adjustment.",
+    "start": 2.257,
+    "end": 4.859
+   },
+   {
+    "text": "Every year, Social Security looks at how much prices went up, using an inflation measure called the CPI-W.",
+    "cap": "Every year, Social Security looks at how much prices went up, using an inflation measure called the CPI-W.",
+    "start": 5.159,
+    "end": 12.903
+   },
+   {
+    "text": "They compare the summer months of this year to the summer months of last year.",
+    "cap": "They compare the summer months of this year to the summer months of last year.",
+    "start": 13.203,
+    "end": 17.193
+   },
+   {
+    "text": "For 2027, prices rose enough to trigger a three point six percent increase.",
+    "cap": "For 2027, prices rose enough to trigger a 3.6% increase.",
+    "start": 17.493,
+    "end": 23.53
+   },
+   {
+    "text": "That's bigger than last year's two point eight percent.",
+    "cap": "That's bigger than last year's 2.8%.",
+    "start": 23.83,
+    "end": 26.667
+   },
+   {
+    "text": "And it shows up in your January 2027 payment.",
+    "cap": "And it shows up in your January 2027 payment.",
+    "start": 26.967,
+    "end": 30.957
+   }
+  ]
+ },
+ {
+  "id": "checks",
+  "type": "A",
+  "text": [
+   "Now let's make it real.",
+   "If your check is fifteen hundred dollars a month, three point six percent adds fifty-four dollars.",
+   "If it's two thousand, you get seventy-two more.",
+   "And if it's three thousand, that's an extra one hundred and eight dollars a month.",
+   "Not bad, right?",
+   "But here's what most people don't realize.",
+   "That's the gross raise.",
+   "Not the take-home."
+  ],
+  "dur": 24.933333333333334,
+  "g0": 79.03333333333333,
+  "sents": [
+   {
+    "text": "Now let's make it real.",
+    "cap": "Now let's make it real.",
+    "start": 0.25,
+    "end": 1.914
+   },
+   {
+    "text": "If your check is fifteen hundred dollars a month, three point six percent adds fifty-four dollars.",
+    "cap": "If your check is $1,500 a month, 3.6% adds $54.",
+    "start": 2.214,
+    "end": 8.273
+   },
+   {
+    "text": "If it's two thousand, you get seventy-two more.",
+    "cap": "If it's $2,000, you get $72 more.",
+    "start": 8.573,
+    "end": 11.602
+   },
+   {
+    "text": "And if it's three thousand, that's an extra one hundred and eight dollars a month.",
+    "cap": "And if it's $3,000, that's an extra $108 a month.",
+    "start": 11.902,
+    "end": 16.574
+   },
+   {
+    "text": "Not bad, right?",
+    "cap": "Not bad, right?",
+    "start": 16.874,
+    "end": 18.197
+   },
+   {
+    "text": "But here's what most people don't realize.",
+    "cap": "But here's what most people don't realize.",
+    "start": 18.497,
+    "end": 20.779
+   },
+   {
+    "text": "That's the gross raise.",
+    "cap": "That's the gross raise.",
+    "start": 21.079,
+    "end": 22.573
+   },
+   {
+    "text": "Not the take-home.",
+    "cap": "Not the take-home.",
+    "start": 22.873,
+    "end": 24.281
+   }
+  ]
+ },
+ {
+  "id": "partb",
+  "type": "F",
+  "clips": [
+   "8413541",
+   "8375706"
+  ],
+  "panel": {
+   "t": "Medicare Part B in 2027",
+   "l": [
+    "Premium: $202.90 \u2192 $209.40 a month",
+    "That's +$6.50 every month",
+    "Yearly deductible: $283 \u2192 $292"
+   ]
+  },
+  "text": [
+   "For most retirees on Medicare, the Part B premium comes straight out of your Social Security check, before you ever see it.",
+   "And for 2027, the standard Part B premium goes up, from two hundred two dollars and ninety cents, to two hundred nine dollars and forty cents a month.",
+   "That's six dollars and fifty cents more.",
+   "The yearly Part B deductible also rises, from two hundred eighty-three dollars to two hundred ninety-two."
+  ],
+  "dur": 30.233333333333334,
+  "g0": 103.96666666666667,
+  "sents": [
+   {
+    "text": "For most retirees on Medicare, the Part B premium comes straight out of your Social Security check, before you ever see it.",
+    "cap": "For most retirees on Medicare, the Part B premium comes straight out of your Social Security check, before you ever see it.",
+    "start": 0.25,
+    "end": 8.101
+   },
+   {
+    "text": "And for 2027, the standard Part B premium goes up, from two hundred two dollars and ninety cents, to two hundred nine dollars and forty cents a month.",
+    "cap": "And for 2027, the standard Part B premium goes up, from $202.90, to $209.40 a month.",
+    "start": 8.401,
+    "end": 19.494
+   },
+   {
+    "text": "That's six dollars and fifty cents more.",
+    "cap": "That's $6.50 more.",
+    "start": 19.794,
+    "end": 22.247
+   },
+   {
+    "text": "The yearly Part B deductible also rises, from two hundred eighty-three dollars to two hundred ninety-two.",
+    "cap": "The yearly Part B deductible also rises, from $283 to $292.",
+    "start": 22.547,
+    "end": 29.587
+   }
+  ]
+ },
+ {
+  "id": "net",
+  "type": "A",
+  "text": [
+   "So let's go back to our two-thousand-dollar example.",
+   "Your raise is seventy-two dollars.",
+   "Medicare takes six fifty of it.",
+   "Your real raise is about sixty-five dollars and fifty cents a month.",
+   "Still a raise.",
+   "But it's smaller than the headline.",
+   "And for some people, the bite is a lot bigger than that."
+  ],
+  "dur": 20.8,
+  "g0": 134.2,
+  "sents": [
+   {
+    "text": "So let's go back to our two-thousand-dollar example.",
+    "cap": "So let's go back to our $2,000 example.",
+    "start": 0.25,
+    "end": 3.407
+   },
+   {
+    "text": "Your raise is seventy-two dollars.",
+    "cap": "Your raise is $72.",
+    "start": 3.707,
+    "end": 5.947
+   },
+   {
+    "text": "Medicare takes six fifty of it.",
+    "cap": "Medicare takes $6.50 of it.",
+    "start": 6.247,
+    "end": 8.338
+   },
+   {
+    "text": "Your real raise is about sixty-five dollars and fifty cents a month.",
+    "cap": "Your real raise is about $65.50 a month.",
+    "start": 8.638,
+    "end": 13.011
+   },
+   {
+    "text": "Still a raise.",
+    "cap": "Still a raise.",
+    "start": 13.311,
+    "end": 14.527
+   },
+   {
+    "text": "But it's smaller than the headline.",
+    "cap": "But it's smaller than the headline.",
+    "start": 14.827,
+    "end": 16.491
+   },
+   {
+    "text": "And for some people, the bite is a lot bigger than that.",
+    "cap": "And for some people, the bite is a lot bigger than that.",
+    "start": 16.791,
+    "end": 20.162
+   }
+  ]
+ },
+ {
+  "id": "enough",
+  "type": "F",
+  "clips": [
+   "6970209",
+   "8439149"
+  ],
+  "panel": {
+   "t": "Now you might be thinking\u2026",
+   "s": "\"At least I'm getting ahead, right?\""
+  },
+  "text": [
+   "Now you might be thinking, okay, but at least I'm getting ahead, right?",
+   "Not exactly.",
+   "And this is important."
+  ],
+  "dur": 8.466666666666667,
+  "g0": 155.0,
+  "sents": [
+   {
+    "text": "Now you might be thinking, okay, but at least I'm getting ahead, right?",
+    "cap": "Now you might be thinking, okay, but at least I'm getting ahead, right?",
+    "start": 0.25,
+    "end": 4.389
+   },
+   {
+    "text": "Not exactly.",
+    "cap": "Not exactly.",
+    "start": 4.689,
+    "end": 5.926
+   },
+   {
+    "text": "And this is important.",
+    "cap": "And this is important.",
+    "start": 6.226,
+    "end": 7.826
+   }
+  ]
+ },
+ {
+  "id": "treadmill",
+  "type": "A",
+  "text": [
+   "A COLA doesn't make you richer.",
+   "It's designed to help you keep up with prices that already went up.",
+   "Think of it like a treadmill.",
+   "The COLA keeps you from sliding backward.",
+   "It doesn't move you forward.",
+   "And if most of your money goes to rent, groceries and health care, your own costs may be rising faster than the average."
+  ],
+  "dur": 21.566666666666666,
+  "g0": 163.46666666666667,
+  "sents": [
+   {
+    "text": "A COLA doesn't make you richer.",
+    "cap": "A COLA doesn't make you richer.",
+    "start": 0.25,
+    "end": 2.213
+   },
+   {
+    "text": "It's designed to help you keep up with prices that already went up.",
+    "cap": "It's designed to help you keep up with prices that already went up.",
+    "start": 2.513,
+    "end": 6.566
+   },
+   {
+    "text": "Think of it like a treadmill.",
+    "cap": "Think of it like a treadmill.",
+    "start": 6.866,
+    "end": 8.615
+   },
+   {
+    "text": "The COLA keeps you from sliding backward.",
+    "cap": "The COLA keeps you from sliding backward.",
+    "start": 8.915,
+    "end": 11.177
+   },
+   {
+    "text": "It doesn't move you forward.",
+    "cap": "It doesn't move you forward.",
+    "start": 11.477,
+    "end": 13.098
+   },
+   {
+    "text": "And if most of your money goes to rent, groceries and health care, your own costs may be rising faster than the average.",
+    "cap": "And if most of your money goes to rent, groceries and health care, your own costs may be rising faster than the average.",
+    "start": 13.398,
+    "end": 20.929
+   }
+  ]
+ },
+ {
+  "id": "four",
+  "type": "A",
+  "text": [
+   "So, before you plan around that three point six percent, here are four things that can quietly shrink it.",
+   "Let's walk through them one by one."
+  ],
+  "dur": 9.433333333333334,
+  "g0": 185.03333333333333,
+  "sents": [
+   {
+    "text": "So, before you plan around that three point six percent, here are four things that can quietly shrink it.",
+    "cap": "So, before you plan around that 3.6%, here are four things that can quietly shrink it.",
+    "start": 0.25,
+    "end": 6.543
+   },
+   {
+    "text": "Let's walk through them one by one.",
+    "cap": "Let's walk through them one by one.",
+    "start": 6.843,
+    "end": 8.785
+   }
+  ]
+ },
+ {
+  "id": "step1",
+  "type": "A",
+  "text": [
+   "Step one.",
+   "Your Part D drug plan, or your Medicare Advantage plan.",
+   "These premiums are set by private insurers, and they change every year.",
+   "If your plan's premium is taken out of your Social Security check, any increase comes straight out of your raise.",
+   "Look at the Annual Notice of Change your plan mailed you this fall.",
+   "And if you're in a Medicare Advantage plan, you get one more chance to switch plans, between January first and March thirty-first."
+  ],
+  "dur": 31.5,
+  "g0": 194.46666666666667,
+  "sents": [
+   {
+    "text": "Step one.",
+    "cap": "Step one.",
+    "start": 0.25,
+    "end": 1.21
+   },
+   {
+    "text": "Your Part D drug plan, or your Medicare Advantage plan.",
+    "cap": "Your Part D drug plan, or your Medicare Advantage plan.",
+    "start": 1.51,
+    "end": 5.435
+   },
+   {
+    "text": "These premiums are set by private insurers, and they change every year.",
+    "cap": "These premiums are set by private insurers, and they change every year.",
+    "start": 5.735,
+    "end": 10.258
+   },
+   {
+    "text": "If your plan's premium is taken out of your Social Security check, any increase comes straight out of your raise.",
+    "cap": "If your plan's premium is taken out of your Social Security check, any increase comes straight out of your raise.",
+    "start": 10.558,
+    "end": 17.662
+   },
+   {
+    "text": "Look at the Annual Notice of Change your plan mailed you this fall.",
+    "cap": "Look at the Annual Notice of Change your plan mailed you this fall.",
+    "start": 17.962,
+    "end": 22.037
+   },
+   {
+    "text": "And if you're in a Medicare Advantage plan, you get one more chance to switch plans, between January first and March thirty-first.",
+    "cap": "And if you're in a Medicare Advantage plan, you get one more chance to switch plans, between January 1 and March 31.",
+    "start": 22.337,
+    "end": 30.849
+   }
+  ]
+ },
+ {
+  "id": "step2",
+  "type": "F",
+  "clips": [
+   "6963492",
+   "31250072",
+   "8123994",
+   "8124014",
+   "8719391"
+  ],
+  "panel": {
+   "t": "Step 2: IRMAA",
+   "s": "Higher income = higher Medicare premiums",
+   "l": [
+    "Based on your tax return from 2 years earlier",
+    "2027 premiums use your 2025 income",
+    "Income dropped? Ask SSA to update it (form SSA\u201144)"
+   ]
+  },
+  "text": [
+   "Step two.",
+   "IRMAA.",
+   "That stands for income-related monthly adjustment amount.",
+   "If your income is above a certain level, you pay more than the standard Part B premium, and more for Part D too.",
+   "And here's the tricky part.",
+   "Medicare looks at your tax return from two years earlier.",
+   "So your 2027 premium is based on your 2025 income.",
+   "A one-time event, like selling a house or a big IRA withdrawal, can push you over the line.",
+   "If your income dropped because you retired, you can ask Social Security to use your newer income, with a form called SSA forty-four."
+  ],
+  "dur": 42.96666666666667,
+  "g0": 225.96666666666667,
+  "sents": [
+   {
+    "text": "Step two.",
+    "cap": "Step two.",
+    "start": 0.25,
+    "end": 1.253
+   },
+   {
+    "text": "IRMAA.",
+    "cap": "IRMAA.",
+    "start": 1.553,
+    "end": 2.449
+   },
+   {
+    "text": "That stands for income-related monthly adjustment amount.",
+    "cap": "That stands for income-related monthly adjustment amount.",
+    "start": 2.749,
+    "end": 6.397
+   },
+   {
+    "text": "If your income is above a certain level, you pay more than the standard Part B premium, and more for Part D too.",
+    "cap": "If your income is above a certain level, you pay more than the standard Part B premium, and more for Part D too.",
+    "start": 6.697,
+    "end": 13.907
+   },
+   {
+    "text": "And here's the tricky part.",
+    "cap": "And here's the tricky part.",
+    "start": 14.207,
+    "end": 15.957
+   },
+   {
+    "text": "Medicare looks at your tax return from two years earlier.",
+    "cap": "Medicare looks at your tax return from two years earlier.",
+    "start": 16.257,
+    "end": 19.606
+   },
+   {
+    "text": "So your 2027 premium is based on your 2025 income.",
+    "cap": "So your 2027 premium is based on your 2025 income.",
+    "start": 19.906,
+    "end": 25.495
+   },
+   {
+    "text": "A one-time event, like selling a house or a big IRA withdrawal, can push you over the line.",
+    "cap": "A one-time event, like selling a house or a big IRA withdrawal, can push you over the line.",
+    "start": 25.795,
+    "end": 32.43
+   },
+   {
+    "text": "If your income dropped because you retired, you can ask Social Security to use your newer income, with a form called SSA forty-four.",
+    "cap": "If your income dropped because you retired, you can ask Social Security to use your newer income, with a form called SSA-44.",
+    "start": 32.73,
+    "end": 42.33
+   }
+  ]
+ },
+ {
+  "id": "step3",
+  "type": "A",
+  "text": [
+   "Step three.",
+   "Taxes on your benefits.",
+   "Depending on your income, up to eighty-five percent of your Social Security can be taxable.",
+   "The income levels where this tax starts are twenty-five thousand dollars for single filers, and thirty-two thousand for married couples filing jointly.",
+   "And here's what most people don't realize.",
+   "Those limits have never been adjusted for inflation.",
+   "So as your check grows, more of it can become taxable.",
+   "One piece of good news: through 2028, people sixty-five and older can claim an extra senior deduction of up to six thousand dollars, which can lower the tax bill for many retirees."
+  ],
+  "dur": 43.733333333333334,
+  "g0": 268.93333333333334,
+  "sents": [
+   {
+    "text": "Step three.",
+    "cap": "Step three.",
+    "start": 0.25,
+    "end": 1.317
+   },
+   {
+    "text": "Taxes on your benefits.",
+    "cap": "Taxes on your benefits.",
+    "start": 1.617,
+    "end": 3.366
+   },
+   {
+    "text": "Depending on your income, up to eighty-five percent of your Social Security can be taxable.",
+    "cap": "Depending on your income, up to 85% of your Social Security can be taxable.",
+    "start": 3.666,
+    "end": 9.618
+   },
+   {
+    "text": "The income levels where this tax starts are twenty-five thousand dollars for single filers, and thirty-two thousand for married couples filing jointly.",
+    "cap": "The income levels where this tax starts are $25,000 for single filers, and $32,000 for married couples filing jointly.",
+    "start": 9.918,
+    "end": 19.475
+   },
+   {
+    "text": "And here's what most people don't realize.",
+    "cap": "And here's what most people don't realize.",
+    "start": 19.775,
+    "end": 22.186
+   },
+   {
+    "text": "Those limits have never been adjusted for inflation.",
+    "cap": "Those limits have never been adjusted for inflation.",
+    "start": 22.486,
+    "end": 25.729
+   },
+   {
+    "text": "So as your check grows, more of it can become taxable.",
+    "cap": "So as your check grows, more of it can become taxable.",
+    "start": 26.029,
+    "end": 29.527
+   },
+   {
+    "text": "One piece of good news: through 2028, people sixty-five and older can claim an extra senior deduction of up to six thousand dollars, which can lower the tax bill for many retirees.",
+    "cap": "One piece of good news: through 2028, people 65 and older can claim an extra senior deduction of up to $6,000, which can lower the tax bill for many retirees.",
+    "start": 29.827,
+    "end": 43.097
+   }
+  ]
+ },
+ {
+  "id": "step4",
+  "type": "F",
+  "clips": [
+   "5466769",
+   "5981353",
+   "5466780"
+  ],
+  "panel": {
+   "t": "Step 4: Your tax withholding",
+   "s": "Choose 7%, 10%, 12% or 22% (form W-4V)"
+  },
+  "text": [
+   "Step four.",
+   "Your tax withholding.",
+   "If you have federal tax withheld from your Social Security, the amount is a percentage you chose: seven, ten, twelve, or twenty-two percent.",
+   "As your check goes up, the dollars withheld go up too.",
+   "That's not lost money.",
+   "It's going toward your tax bill.",
+   "But it does mean a little less shows up in your account each month.",
+   "You can change it anytime with form W-4V."
+  ],
+  "dur": 29.2,
+  "g0": 312.6666666666667,
+  "sents": [
+   {
+    "text": "Step four.",
+    "cap": "Step four.",
+    "start": 0.25,
+    "end": 1.338
+   },
+   {
+    "text": "Your tax withholding.",
+    "cap": "Your tax withholding.",
+    "start": 1.638,
+    "end": 3.238
+   },
+   {
+    "text": "If you have federal tax withheld from your Social Security, the amount is a percentage you chose: seven, ten, twelve, or twenty-two percent.",
+    "cap": "If you have federal tax withheld from your Social Security, the amount is a percentage you chose: 7, 10, 12, or 22%.",
+    "start": 3.538,
+    "end": 13.181
+   },
+   {
+    "text": "As your check goes up, the dollars withheld go up too.",
+    "cap": "As your check goes up, the dollars withheld go up too.",
+    "start": 13.481,
+    "end": 16.873
+   },
+   {
+    "text": "That's not lost money.",
+    "cap": "That's not lost money.",
+    "start": 17.173,
+    "end": 18.837
+   },
+   {
+    "text": "It's going toward your tax bill.",
+    "cap": "It's going toward your tax bill.",
+    "start": 19.137,
+    "end": 21.035
+   },
+   {
+    "text": "But it does mean a little less shows up in your account each month.",
+    "cap": "But it does mean a little less shows up in your account each month.",
+    "start": 21.335,
+    "end": 24.749
+   },
+   {
+    "text": "You can change it anytime with form W-4V.",
+    "cap": "You can change it anytime with form W-4V.",
+    "start": 25.049,
+    "end": 28.547
+   }
+  ]
+ },
+ {
+  "id": "notice",
+  "type": "A",
+  "text": [
+   "So how do you see your exact new amount?",
+   "Social Security mails a COLA notice in December.",
+   "And if you have a my Social Security account, you can also find it online, in the Message Center.",
+   "That notice shows your new benefit, your Medicare deductions, and the amount you'll actually be paid.",
+   "That last line is the only number that matters for your budget."
+  ],
+  "dur": 24.633333333333333,
+  "g0": 341.8666666666667,
+  "sents": [
+   {
+    "text": "So how do you see your exact new amount?",
+    "cap": "So how do you see your exact new amount?",
+    "start": 0.25,
+    "end": 2.767
+   },
+   {
+    "text": "Social Security mails a COLA notice in December.",
+    "cap": "Social Security mails a COLA notice in December.",
+    "start": 3.067,
+    "end": 6.63
+   },
+   {
+    "text": "And if you have a my Social Security account, you can also find it online, in the Message Center.",
+    "cap": "And if you have a my Social Security account, you can also find it online, in the Message Center.",
+    "start": 6.93,
+    "end": 13.138
+   },
+   {
+    "text": "That notice shows your new benefit, your Medicare deductions, and the amount you'll actually be paid.",
+    "cap": "That notice shows your new benefit, your Medicare deductions, and the amount you'll actually be paid.",
+    "start": 13.438,
+    "end": 19.731
+   },
+   {
+    "text": "That last line is the only number that matters for your budget.",
+    "cap": "That last line is the only number that matters for your budget.",
+    "start": 20.031,
+    "end": 23.978
+   }
+  ]
+ },
+ {
+  "id": "recap",
+  "type": "A",
+  "text": [
+   "So let's summarize.",
+   "First, the 2027 COLA is three point six percent, starting with your January payment.",
+   "Second, Medicare Part B rises six dollars and fifty cents, to two hundred nine forty a month.",
+   "Third, check your drug plan or Advantage plan premium, and whether IRMAA applies to you.",
+   "Fourth, remember taxes and withholding.",
+   "And fifth, budget with your net payment, not the headline."
+  ],
+  "dur": 28.866666666666667,
+  "g0": 366.5,
+  "sents": [
+   {
+    "text": "So let's summarize.",
+    "cap": "So let's summarize.",
+    "start": 0.25,
+    "end": 1.722
+   },
+   {
+    "text": "First, the 2027 COLA is three point six percent, starting with your January payment.",
+    "cap": "First, the 2027 COLA is 3.6%, starting with your January payment.",
+    "start": 2.022,
+    "end": 9.041
+   },
+   {
+    "text": "Second, Medicare Part B rises six dollars and fifty cents, to two hundred nine forty a month.",
+    "cap": "Second, Medicare Part B rises $6.50, to $209.40 a month.",
+    "start": 9.341,
+    "end": 15.655
+   },
+   {
+    "text": "Third, check your drug plan or Advantage plan premium, and whether IRMAA applies to you.",
+    "cap": "Third, check your drug plan or Advantage plan premium, and whether IRMAA applies to you.",
+    "start": 15.955,
+    "end": 21.737
+   },
+   {
+    "text": "Fourth, remember taxes and withholding.",
+    "cap": "Fourth, remember taxes and withholding.",
+    "start": 22.037,
+    "end": 24.554
+   },
+   {
+    "text": "And fifth, budget with your net payment, not the headline.",
+    "cap": "And fifth, budget with your net payment, not the headline.",
+    "start": 24.854,
+    "end": 28.225
+   }
+  ]
+ },
+ {
+  "id": "outro",
+  "type": "F",
+  "clips": [
+   "8161471",
+   "7893131",
+   "8939290"
+  ],
+  "panel": {
+   "t": "Plan with the net,",
+   "s": "not the headline."
+  },
+  "text": [
+   "Because here's the truth most retirees learn eventually.",
+   "A raise you plan for is worth more than a raise that surprises you.",
+   "Now I'm curious.",
+   "How much did your check actually go up after Medicare?",
+   "Let me know in the comments.",
+   "It helps other viewers see what's real.",
+   "And if this video made your raise a little clearer, hit subscribe.",
+   "See you in the next one."
+  ],
+  "dur": 25.133333333333333,
+  "g0": 395.3666666666667,
+  "sents": [
+   {
+    "text": "Because here's the truth most retirees learn eventually.",
+    "cap": "Because here's the truth most retirees learn eventually.",
+    "start": 0.25,
+    "end": 3.706
+   },
+   {
+    "text": "A raise you plan for is worth more than a raise that surprises you.",
+    "cap": "A raise you plan for is worth more than a raise that surprises you.",
+    "start": 4.006,
+    "end": 8.315
+   },
+   {
+    "text": "Now I'm curious.",
+    "cap": "Now I'm curious.",
+    "start": 8.615,
+    "end": 10.002
+   },
+   {
+    "text": "How much did your check actually go up after Medicare?",
+    "cap": "How much did your check actually go up after Medicare?",
+    "start": 10.302,
+    "end": 13.737
+   },
+   {
+    "text": "Let me know in the comments.",
+    "cap": "Let me know in the comments.",
+    "start": 14.037,
+    "end": 15.765
+   },
+   {
+    "text": "It helps other viewers see what's real.",
+    "cap": "It helps other viewers see what's real.",
+    "start": 16.065,
+    "end": 18.241
+   },
+   {
+    "text": "And if this video made your raise a little clearer, hit subscribe.",
+    "cap": "And if this video made your raise a little clearer, hit subscribe.",
+    "start": 18.541,
+    "end": 22.53
+   },
+   {
+    "text": "See you in the next one.",
+    "cap": "See you in the next one.",
+    "start": 22.83,
+    "end": 24.494
+   }
+  ]
+ }
+]

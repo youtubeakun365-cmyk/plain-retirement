@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#123B33"/>
+  <defs><clipPath id="egg"><path d="M400 150 C540 150 620 360 620 480 C620 600 520 670 400 670 C280 670 180 600 180 480 C180 360 260 150 400 150 Z"/></clipPath></defs>
+  <path d="M400 150 C540 150 620 360 620 480 C620 600 520 670 400 670 C280 670 180 600 180 480 C180 360 260 150 400 150 Z" fill="#F4F1EA"/>
+  <g clip-path="url(#egg)" fill="#E2B547">
+    <rect x="250" y="520" width="70" height="200"/>
+    <rect x="345" y="450" width="70" height="270"/>
+    <rect x="440" y="370" width="70" height="350" fill="#3FB37F"/>
+  </g>
+</svg>

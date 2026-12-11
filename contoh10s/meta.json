@@ -1,0 +1,30 @@
+{
+ "total": 12.191,
+ "lines": [
+  {
+   "text": "Picture this.",
+   "start": 0.3,
+   "end": 1.367
+  },
+  {
+   "text": "You open your Social Security letter.",
+   "start": 1.617,
+   "end": 3.985
+  },
+  {
+   "text": "A three point six percent raise!",
+   "start": 4.235,
+   "end": 6.347
+  },
+  {
+   "text": "But then you look closer...",
+   "start": 6.597,
+   "end": 8.239
+  },
+  {
+   "text": "and Medicare quietly takes a big bite out of it.",
+   "start": 8.489,
+   "end": 11.391
+  }
+ ]
+}
