@@ -12,3 +12,5 @@ Aturan:
 - Teks tidak boleh keluar dari box atau pill. Lebarkan box, atau pakai cal2 dan teks kecil. Elemen tidak boleh saling menutupi (pernah terjadi: stamp menutupi teks, panah menimpa label).
 - Render: `node preview.js` → grid xstack untuk dicek → `node render_a.js` (4 paralel) → ffmpeg → build/seg_<id>.mp4.
 Laporkan path grid preview supaya QC bisa memeriksa.
+
+WAJIB: ikuti SOP.md bagian 0 (Aturan Umum) dan bagian 6. Tutup setiap pekerjaan dengan blok SERAH TERIMA.

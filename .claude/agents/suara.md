@@ -13,3 +13,5 @@ Aturan tetap: suara af_heart, speed 0.95. Klip per kalimat. Jeda 0.3 detik antar
 
 Output: narration.wav dan meta.json (per scene: sents [{text, cap, start, end}], dur, g0).
 QC sendiri: total durasi sesuai target. Dengarkan sampel pengucapan untuk kata sulit dengan membuat klip uji dan cek panjangnya. Laporkan kata yang terdengar janggal.
+
+WAJIB: ikuti SOP.md bagian 0 (Aturan Umum) dan bagian 5. Tutup setiap pekerjaan dengan blok SERAH TERIMA.

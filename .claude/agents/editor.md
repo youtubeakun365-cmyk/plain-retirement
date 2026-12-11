@@ -9,3 +9,5 @@ B-roll: hanya dari Pexels (videos.pexels.com). Catat id, url, dan fotografer di 
 Thumbnail: thumb.js (Playwright) → thumbnail-<id>.jpg 1280x720, <2MB, sesuai ide dari tim SEO.
 Cek output dengan ffprobe: durasi = total meta.json (±0.1 detik), 30fps, audio AAC, resolusi benar (Shorts 1080x1920).
 Jangan upload apa pun. Upload hanya dilakukan produser setelah pemilik menjawab "ya".
+
+WAJIB: ikuti SOP.md bagian 0 (Aturan Umum) dan bagian 7. Tutup setiap pekerjaan dengan blok SERAH TERIMA.

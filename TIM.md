@@ -23,3 +23,5 @@ Produser (Claude, sesi utama) mengoordinasikan tim dan menjadi satu-satunya yang
 - Tidak publish tanpa "ya". Risiko dilaporkan SEBELUM produksi.
 - Kredit vidIQ: sebutkan biaya sebelum memakainya.
 - Jadwal: 2 video panjang (8–10 menit) + 5 Shorts per minggu, laporan setiap Senin.
+
+SOP lengkap per peran: lihat SOP.md.

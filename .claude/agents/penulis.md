@@ -17,3 +17,5 @@ Wajib:
 - Tulis kalimat dengan pengucapan yang ramah TTS, lalu catat di notes.md kata yang perlu diganti `say()`: singkatan seperti COBRA → "Cobra", situs .gov, dan nomor form.
 - Jangan menyalin naskah atau frasa pesaing.
 - Hindari klaim jaminan, nasihat pribadi, dan topik yang bisa terkena batasan iklan.
+
+WAJIB: ikuti SOP.md bagian 0 (Aturan Umum) dan bagian 4. Tutup setiap pekerjaan dengan blok SERAH TERIMA.

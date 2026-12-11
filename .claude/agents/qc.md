@@ -13,3 +13,5 @@ Checklist:
 5. METADATA: judul ≤100 karakter, chapters mulai 0:00 dan cocok dengan meta.json, kredit Pexels lengkap, disclaimer, catatan suara AI, link video terkait benar.
 6. KEBIJAKAN: konten bukan "reused/repetitive" (beda dari video sebelumnya), tidak ada klaim menyesatkan, label konten AI disarankan "Ya" di Studio.
 Laporan dalam bahasa Indonesia, maksimal 15 baris.
+
+WAJIB: ikuti SOP.md bagian 0 (Aturan Umum) dan bagian 8. Tutup setiap pekerjaan dengan blok SERAH TERIMA.

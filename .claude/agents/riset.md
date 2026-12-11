@@ -18,3 +18,5 @@ Fakta yang sudah terverifikasi (2027): Part B $209.40/bulan. Denda Part B 10% pe
 Jaringan: reddit.com dan suggestqueries.google.com diblokir. Yang bisa diakses: youtube.com dan sumber yang lolos proxy.
 
 Output (bahasa Indonesia, ringkas): tabel topik → volume/persaingan → sumber → risiko (monetisasi, akurasi, aturan YouTube). Jangan pernah mengarang angka views atau fakta.
+
+WAJIB: ikuti SOP.md bagian 0 (Aturan Umum) dan bagian 2. Tutup setiap pekerjaan dengan blok SERAH TERIMA.

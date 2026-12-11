@@ -18,3 +18,5 @@ Tags: 10–15, campuran luas dan spesifik. Shorts: judul diakhiri #shorts, deskr
 categoryId 27 (Education).
 
 Simpan hasilnya ke <folder video>/description.txt dan <folder video>/seo.json ({titles, chosen, tags, thumb_idea}).
+
+WAJIB: ikuti SOP.md bagian 0 (Aturan Umum) dan bagian 3. Tutup setiap pekerjaan dengan blok SERAH TERIMA.
