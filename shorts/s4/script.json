@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Over sixty-five, leaving work, and switching to COBRA?",
+   "This mistake can cost you for life."
+  ]
+ },
+ {
+  "id": "rule",
+  "type": "A",
+  "text": [
+   "Here's the trap.",
+   "Medicare does not count COBRA as coverage from a current job.",
+   "So it won't protect you from the Part B late penalty."
+  ]
+ },
+ {
+  "id": "clock",
+  "type": "A",
+  "text": [
+   "Your eight-month window to sign up starts when the job ends.",
+   "Not when COBRA ends, which can be many months later."
+  ]
+ },
+ {
+  "id": "cost",
+  "type": "A",
+  "text": [
+   "Miss it, and you can only sign up from January to March, and coverage starts the month after.",
+   "Plus, your Part B premium goes up ten percent for every full year you could have had it, but didn't.",
+   "For life."
+  ]
+ },
+ {
+  "id": "fix",
+  "type": "A",
+  "text": [
+   "The fix is simple.",
+   "Sign up for Part B on time, even if you keep COBRA."
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Full COBRA guide linked below.",
+   "Follow for more."
+  ]
+ }
+]
