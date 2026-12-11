@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruang kerja tim</title>
+<meta name="claude:search" content="Ruang kerja tim produksi video YouTube yang digambar seperti peta jalur jaringan. Setiap pekerja AI (riset, SEO, penulis, suara, motion, editor, QC) adalah stasiun di jalur, dengan stasiun aktif menyala dan paket kerja mengalir di antaranya. Ada panel pekerjaan saat ini, gerbang persetujuan, log aktivitas, antrean video dan daftar tim. Mirip papan status jaringan atau peta rute.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an operations board the owner glances at to see who is working
+   IDEA a survey/route map: the production line is a route, each worker a station, approvals are checkpoints
+   PICTURE the route map with ten stations, the live one pulsing magenta and a packet travelling into it
+   COLOUR sea blue ground band, land white panels, ink, route magenta for live work, contour brown for waiting
+   TYPE Overpass 800 display + Overpass text
+   LAYOUT laptop: title row, map full width in a sea band, then "sekarang" + log side by side, then team and queue; phone: map turns vertical */
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#0f2a35);--land:light-dark(#fbfbf2,#13252e);--bg:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e4eef0);--mute:light-dark(#4f6470,#9fb4bc);--line:light-dark(#c9d6d6,#2a4350);--mag:#d6127e;--brn:light-dark(#a8551b,#e08a4c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(22px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(30px,4.4vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0 0 6px;text-wrap:balance}
+h2{font-weight:800;font-size:22px;letter-spacing:-.01em;margin:0 0 12px}
+.lead{font-size:17px;margin:0;max-width:70ch}
+.lead b{color:var(--mag)}
+.meta{color:var(--mute);font-size:14px;margin-top:6px}
+.sea{background:var(--sea)}
+.fig{position:relative;height:400px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{paint-order:stroke;stroke:var(--sea);stroke-width:4px;fill:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:2px solid var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.panel{background:var(--land);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.now h3{font-size:24px;line-height:1.15;margin:2px 0 6px;font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.chip{border:1.5px solid var(--line);border-radius:99px;padding:4px 12px;font-size:14px;white-space:nowrap}
+.chip.ok{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.chip.wait{border-color:var(--brn);color:var(--brn);font-weight:600}
+.task{border-left:3px solid var(--mag);padding:6px 0 6px 12px;margin-top:12px}
+.log{list-style:none;margin:0;padding:0;max-height:330px;overflow:auto}
+.log li{display:grid;grid-template-columns:4.2em 4.5em minmax(0,1fr);gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.log li.empty{display:block}
+.log time{color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.log b{white-space:nowrap}
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--land);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px}
+.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:19px;border:2px solid var(--ink);grid-row:span 3}
+.av.kerja{background:var(--mag);border-color:var(--mag);color:#fff}
+.av.selesai{background:var(--ink);color:var(--bg)}
+.av.tunggu{border-color:var(--brn);color:var(--brn)}
+.card .n{font-weight:800;font-size:17px;line-height:1.2}
+.card .r{color:var(--mute);font-size:14px}
+.card .d{font-size:14px;grid-column:1/-1;margin-top:6px}
+.st{font-size:13px;font-weight:600;white-space:nowrap}
+.st.kerja{color:var(--mag)}.st.tunggu{color:var(--brn)}.st.idle{color:var(--mute)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--mute);border-bottom:2px solid var(--ink);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:9px 10px}
+.empty{color:var(--mute);font-style:italic}
+@keyframes pulse{0%{r:24;opacity:.55}100%{r:40;opacity:0}}
+.pulse{animation:pulse 1.6s ease-out infinite;fill:var(--mag)}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none;opacity:.25}}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.fig{height:700px}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute)}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>Ruang kerja tim Plain Retirement</h1>
+<p class="lead" id="lead">Memuat status tim…</p>
+<div class="meta" id="upd"></div>
+</div></header>
+
+<section class="band sea" aria-label="Peta jalur kerja"><div class="wrap">
+<div class="fig"><svg id="map" role="img" aria-label="Peta jalur produksi dari riset sampai upload"></svg></div>
+<div class="legend"><span><i style="background:var(--mag);border-color:var(--mag)"></i>Sedang bekerja</span><span><i style="background:var(--ink)"></i>Selesai</span><span><i style="border-color:var(--brn)"></i>Menunggu</span><span><i style="border-color:var(--mute)"></i>Belum mulai</span><span>◆ Gerbang persetujuan</span></div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+<div class="panel now" id="now"><h2>Sedang dikerjakan</h2><p class="empty">Belum ada pekerjaan.</p></div>
+<div class="panel"><h2>Log aktivitas</h2><ul class="log" id="log"><li class="empty">Belum ada aktivitas.</li></ul></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>Tim</h2>
+<div class="team" id="team"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>Antrean produksi</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Kode</th><th>Judul</th><th>Jenis</th><th>Tahap</th><th>Status</th></tr></thead><tbody id="queue"><tr><td colspan="5" class="empty">Antrean kosong.</td></tr></tbody></table></div>
+</div></section>
+
+<script>
+{
+const TEAM=[
+ {id:"produser",n:"Raka",r:"Produser",d:"Mengatur tim, kirim checklist dan preview ke pemilik, upload setelah \"ya\".",sop:1},
+ {id:"riset",n:"Sinta",r:"Riset",d:"Cari topik dari pertanyaan nyata, cek persaingan, cek fakta dari situs .gov.",sop:2},
+ {id:"seo",n:"Bima",r:"SEO",d:"Dua opsi judul, ide thumbnail, deskripsi, chapters dan tags.",sop:3},
+ {id:"penulis",n:"Laras",r:"Penulis naskah",d:"Naskah video 8–10 menit dan Shorts 30–50 detik dengan Linda dan Tom.",sop:4},
+ {id:"suara",n:"Gilang",r:"Studio suara",d:"Narasi Kokoro suara Heart 0.95 dan timing caption.",sop:5},
+ {id:"motion",n:"Nadia",r:"Motion",d:"Animasi SVG dan render; Shorts vertikal penuh.",sop:6},
+ {id:"editor",n:"Yoga",r:"Editor",d:"B-roll Pexels, gabung segmen, narasi dan thumbnail.",sop:7},
+ {id:"qc",n:"Tegar",r:"Quality control",d:"Cek fakta, layout, audio, metadata, kebijakan: LULUS atau GAGAL.",sop:8}];
+const BY=Object.fromEntries(TEAM.map(t=>[t.id,t]));
+const ROUTE=[
+ {k:"riset",a:"riset"},{k:"seo",a:"seo"},{k:"oke",g:"Oke pemilik"},{k:"penulis",a:"penulis"},{k:"suara",a:"suara"},
+ {k:"motion",a:"motion"},{k:"editor",a:"editor"},{k:"qc",a:"qc"},{k:"ya",g:"Ya pemilik"},{k:"upload",a:"produser",lab:"Upload"}];
+const STL={kerja:"Bekerja",selesai:"Selesai",tunggu:"Menunggu",idle:"Belum mulai"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const hm=t=>{if(!t)return"";const d=new Date(t);return String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0")};
+let board=null,logs=[],queue=[];
+const $=id=>document.getElementById(id);
+const stOf=s=>{if(!board)return"idle";if(s.g){const v=(board.gates||{})[s.k];return v==="lolos"?"selesai":v==="tunggu"?"tunggu":"idle"}
+ if(s.k==="upload")return (board.agents||{}).upload?.st||"idle";return (board.agents||{})[s.a]?.st||"idle"};
+const svg=$("map");
+function draw(){
+ const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
+ const narrow=W<520,P=[];
+ if(narrow){const x=46,top=40,step=(H-80)/9;ROUTE.forEach((s,i)=>P.push([x,top+i*step]))}
+ else{const mx=Math.max(60,W*.07),gx=(W-2*mx)/4,y1=H*.2,y2=H*.62;
+  ROUTE.forEach((s,i)=>P.push(i<5?[mx+i*gx,y1]:[mx+(9-i)*gx,y2]))}
+ const ai=board?ROUTE.findIndex(s=>s.k===board.stage):-1;
+ let segs="",nodes="",labels="";
+ for(let i=0;i<9;i++){const[a,b]=[P[i],P[i+1]];
+  const d=(!narrow&&i===4)?`M${a[0]} ${a[1]} C${a[0]+70} ${a[1]} ${b[0]+70} ${b[1]} ${b[0]} ${b[1]}`:`M${a[0]} ${a[1]} L${b[0]} ${b[1]}`;
+  const done=ai>=0&&i<ai-1,live=ai>=0&&i===ai-1;
+  segs+=`<path d="${d}" fill="none" stroke="${live?"var(--mag)":"var(--ink)"}" stroke-width="${done||live?5:2.5}" ${done||live?"":'stroke-dasharray="6 7" opacity=".55"'} stroke-linecap="round"/>`;
+  if(live)segs+=`<circle r="7" fill="var(--mag)" stroke="var(--sea)" stroke-width="3"><animateMotion dur="1.8s" repeatCount="indefinite" path="${d}"/></circle>`}
+ ROUTE.forEach((s,i)=>{const[x,y]=P[i],st=stOf(s),fill=st==="kerja"?"var(--mag)":st==="selesai"?"var(--ink)":"var(--land)",
+  stroke=st==="kerja"?"var(--mag)":st==="tunggu"?"var(--brn)":st==="idle"?"var(--mute)":"var(--ink)",tc=st==="kerja"||st==="selesai"?"var(--land)":stroke;
+  if(i===ai&&(st==="kerja"||st==="tunggu"))nodes+=`<circle cx="${x}" cy="${y}" r="24" class="pulse" style="${st==="tunggu"?"fill:var(--brn)":""}"/>`;
+  if(s.g)nodes+=`<rect x="${x-17}" y="${y-17}" width="34" height="34" rx="4" transform="rotate(45 ${x} ${y})" fill="${fill}" stroke="${stroke}" stroke-width="3"/>`;
+  else{const t=BY[s.a];nodes+=`<circle cx="${x}" cy="${y}" r="22" fill="${fill}" stroke="${stroke}" stroke-width="3"/><text x="${x}" y="${y+7}" text-anchor="middle" font-weight="800" font-size="19" style="stroke:none;fill:${tc}">${esc(t.n[0])}</text>`}
+  const t=s.g?null:BY[s.a],l1=s.g?s.g:t.n,l2=s.g?"Gerbang":(s.lab||t.r),l3=STL[st];
+  const col=st==="kerja"?"var(--mag)":st==="tunggu"?"var(--brn)":"var(--mute)";
+  if(narrow)labels+=`<text x="${x+40}" y="${y-4}" font-weight="800" font-size="15">${esc(l1)} <tspan font-weight="400" fill="var(--mute)">· ${esc(l2)}</tspan></text><text x="${x+40}" y="${y+15}" font-size="13" font-weight="600" style="fill:${col}">${esc(l3)}</text>`;
+  else labels+=`<text x="${x}" y="${y+44}" text-anchor="middle" font-weight="800" font-size="15">${esc(l1)}</text><text x="${x}" y="${y+62}" text-anchor="middle" font-size="13" style="fill:var(--mute)">${esc(l2)}</text><text x="${x}" y="${y+79}" text-anchor="middle" font-size="13" font-weight="600" style="fill:${col}">${esc(l3)}</text>`});
+ svg.innerHTML=segs+nodes+labels}
+const ro=new ResizeObserver(draw);ro.observe(svg);
+function render(){
+ draw();
+ const ag=(board&&board.agents)||{};
+ if(board&&board.project){const p=board.project,s=ROUTE.find(r=>r.k===board.stage),who=s?(s.g?s.g:BY[s.a].n+" ("+(s.lab||BY[s.a].r)+")"):"–";
+  $("lead").innerHTML=`<b>${esc(p.code)}</b> · ${esc(p.title)} — sekarang di <b>${esc(who)}</b>.`;
+  const g=board.gates||{},chip=(k,l)=>`<span class="chip ${g[k]==="lolos"?"ok":g[k]==="tunggu"?"wait":""}">${esc(l)}: ${g[k]==="lolos"?"lolos":g[k]==="tunggu"?"menunggu":"belum"}</span>`;
+  $("now").innerHTML=`<h2>Sedang dikerjakan</h2><div class="r" style="color:var(--mute)">${esc(p.code)} · ${esc(p.type)}</div><h3>${esc(p.title)}</h3>`+
+   `<div class="chips">${chip("oke","Oke pemilik")}${chip("qc","QC")}${chip("ya","Ya pemilik")}</div>`+
+   (board.note?`<div class="task">${esc(board.note)}</div>`:"");
+  $("upd").textContent=board.updated?"Diperbarui "+new Date(board.updated).toLocaleString("id-ID",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):""}
+ $("team").innerHTML=TEAM.map(t=>{const a=t.id==="produser"?(ag.produser||{}):(ag[t.id]||{}),st=a.st||"idle";
+  return `<div class="card"><div class="av ${st}">${esc(t.n[0])}</div><div class="n">${esc(t.n)}</div><div class="r">${esc(t.r)} · SOP bag. ${t.sop}</div><div class="st ${st}">${esc(STL[st]||st)}${a.task?" — "+esc(a.task):""}</div><div class="d">${esc(t.d)}</div></div>`}).join("");
+ $("log").innerHTML=logs.length?logs.map(l=>`<li><time>${esc(hm(l.t))}</time><b>${esc(BY[l.who]?.n||l.who)}</b><span>${esc(l.msg)}</span></li>`).join(""):'<li class="empty">Belum ada aktivitas.</li>';
+ $("queue").innerHTML=queue.length?queue.map(q=>`<tr><td data-l="Kode"><b>${esc(q.code)}</b></td><td data-l="Judul">${esc(q.title)}</td><td data-l="Jenis">${esc(q.type)}</td><td data-l="Tahap">${esc(q.stage)}</td><td data-l="Status">${esc(q.status)}</td></tr>`).join(""):'<tr><td colspan="5" class="empty">Antrean kosong.</td></tr>'}
+render();
+(async()=>{
+ const db=await window.claude?.use?.("db");
+ if(!db){$("lead").textContent="Status langsung tidak tersedia di tampilan ini. Buka halaman ini saat masuk ke akun.";return}
+ const timer=setTimeout(()=>{if(!board)$("lead").textContent="Belum ada status dari tim."},10000);
+ db.doc("state/board").onSnapshot(s=>{clearTimeout(timer);board=s.exists?s.data():null;if(!board)$("lead").textContent="Belum ada status dari tim.";render()},()=>{clearTimeout(timer);$("lead").textContent="Gagal memuat status."});
+ db.collection("log").orderBy("t","desc").limit(40).onSnapshot(s=>{logs=s.docs.map(d=>d.data());render()},()=>{});
+ db.collection("queue").orderBy("order").onSnapshot(s=>{queue=s.docs.map(d=>d.data());render()},()=>{});
+})();
+}
+</script>
+</body>
+</html>
