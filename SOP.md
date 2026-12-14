@@ -186,7 +186,8 @@ Berlaku untuk semua agen. Kalau ada yang bertentangan, urutan prioritasnya: **At
    - elemen bertumpuk;
    - typo.
 6. Render dengan `node render_a.js` → ffmpeg → `build/seg_<id>.mp4`.
-7. Serahkan ke Editor beserta path grid preview.
+7. **Shorts, frame pertama (t=0) WAJIB penuh:** teks hook besar, angka kerugian, karakter berekspresi, dan caption sudah tampil tanpa animasi masuk. Pelajaran S4: frame pertama hanya karakter diam, sehingga 54,6% penonton langsung menggeser layar.
+8. Serahkan ke Editor beserta path grid preview.
 
 ---
 
@@ -219,7 +220,7 @@ Berlaku untuk semua agen. Kalau ada yang bertentangan, urutan prioritasnya: **At
 **Input:** `final.mp4`, thumbnail, `script.json`, `riset.md`, `description.txt`.
 **Output:** `qc.md` berisi LULUS / GAGAL.
 
-Periksa 6 area. Setiap temuan ditulis lengkap dengan scene dan detiknya.
+Periksa 7 area. Setiap temuan ditulis lengkap dengan scene dan detiknya.
 
 1. **Fakta:** setiap angka di caption cocok dengan riset ✅.
 2. **Visual:** 1 frame per kalimat. Tidak boleh ada teks terpotong atau tertutup, typo, atau angka yang dieja di caption.
@@ -228,18 +229,19 @@ Periksa 6 area. Setiap temuan ditulis lengkap dengan scene dan detiknya.
    - tanpa clipping;
    - tanpa jeda >1.5 detik;
    - pengucapan benar.
-4. **Teknis:**
+4. **Hook Shorts:** cek frame 0. Kalau belum ada teks hook dan angka, hasilnya GAGAL.
+5. **Teknis:**
    - resolusi benar;
    - 30fps;
    - panjang sesuai target (Shorts ≤60 detik).
-5. **Metadata:**
+6. **Metadata:**
    - judul sesuai isi;
    - chapters benar;
    - kredit lengkap;
    - disclaimer ada;
    - catatan suara AI ada;
    - link benar.
-6. **Kebijakan:**
+7. **Kebijakan:**
    - tidak terlihat seperti konten berulang (reused content);
    - tidak ada klaim menyesatkan;
    - aman untuk iklan.
