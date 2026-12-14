@@ -1,0 +1,122 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Sixty-three days.",
+   "That's all it takes to get a Medicare penalty that can last for life."
+  ],
+  "dur": 6.166666666666667,
+  "g0": 0,
+  "sents": [
+   {
+    "text": "Sixty-three days.",
+    "cap": "63 days.",
+    "start": 0.04,
+    "end": 1.32
+   },
+   {
+    "text": "That's all it takes to get a Medicare penalty that can last for life.",
+    "cap": "That's all it takes to get a Medicare penalty that can last for life.",
+    "start": 1.62,
+    "end": 5.503
+   }
+  ]
+ },
+ {
+  "id": "rule",
+  "type": "A",
+  "text": [
+   "After your first sign-up window, sixty-three days in a row without drug coverage means a Part D late penalty."
+  ],
+  "dur": 7.933333333333334,
+  "g0": 6.166666666666667,
+  "sents": [
+   {
+    "text": "After your first sign-up window, sixty-three days in a row without drug coverage means a Part D late penalty.",
+    "cap": "After your first sign-up window, 63 days in a row without drug coverage means a Part D late penalty.",
+    "start": 0.25,
+    "end": 7.269
+   }
+  ]
+ },
+ {
+  "id": "cost",
+  "type": "A",
+  "text": [
+   "It's one percent for every month without it.",
+   "Two years? Twenty-four percent extra.",
+   "Every month, as long as you have Part D."
+  ],
+  "dur": 8.533333333333333,
+  "g0": 14.100000000000001,
+  "sents": [
+   {
+    "text": "It's one percent for every month without it.",
+    "cap": "It's 1% for every month without it.",
+    "start": 0.25,
+    "end": 2.597
+   },
+   {
+    "text": "Two years? Twenty-four percent extra.",
+    "cap": "2 years? 24% extra.",
+    "start": 2.897,
+    "end": 5.158
+   },
+   {
+    "text": "Every month, as long as you have Part D.",
+    "cap": "Every month, as long as you have Part D.",
+    "start": 5.458,
+    "end": 7.89
+   }
+  ]
+ },
+ {
+  "id": "fix",
+  "type": "A",
+  "text": [
+   "Drug coverage from a job or union?",
+   "Make sure it's creditable. Your plan's yearly notice tells you."
+  ],
+  "dur": 6.8,
+  "g0": 22.633333333333333,
+  "sents": [
+   {
+    "text": "Drug coverage from a job or union?",
+    "cap": "Drug coverage from a job or union?",
+    "start": 0.25,
+    "end": 2.362
+   },
+   {
+    "text": "Make sure it's creditable. Your plan's yearly notice tells you.",
+    "cap": "Make sure it's creditable. Your plan's yearly notice tells you.",
+    "start": 2.662,
+    "end": 6.161
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for one Medicare deadline every week.",
+   "And remember:"
+  ],
+  "dur": 4.633333333333334,
+  "g0": 29.433333333333334,
+  "sents": [
+   {
+    "text": "Follow for one Medicare deadline every week.",
+    "cap": "Follow for one Medicare deadline every week.",
+    "start": 0.25,
+    "end": 2.853
+   },
+   {
+    "text": "And remember:",
+    "cap": "And remember:",
+    "start": 3.153,
+    "end": 4.134
+   }
+  ]
+ }
+]

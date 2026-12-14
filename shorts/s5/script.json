@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Sixty-three days.",
+   "That's all it takes to get a Medicare penalty that can last for life."
+  ]
+ },
+ {
+  "id": "rule",
+  "type": "A",
+  "text": [
+   "After your first sign-up window, sixty-three days in a row without drug coverage means a Part D late penalty."
+  ]
+ },
+ {
+  "id": "cost",
+  "type": "A",
+  "text": [
+   "It's one percent for every month without it.",
+   "Two years? Twenty-four percent extra.",
+   "Every month, as long as you have Part D."
+  ]
+ },
+ {
+  "id": "fix",
+  "type": "A",
+  "text": [
+   "Drug coverage from a job or union?",
+   "Make sure it's creditable. Your plan's yearly notice tells you."
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for one Medicare deadline every week.",
+   "And remember:"
+  ]
+ }
+]
