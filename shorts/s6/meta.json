@@ -1,0 +1,108 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Six months.",
+   "After that, Medigap insurers can turn you down."
+  ],
+  "dur": 4.733333333333333,
+  "g0": 0,
+  "sents": [
+   {
+    "text": "Six months.",
+    "cap": "6 months.",
+    "start": 0.04,
+    "end": 0.979
+   },
+   {
+    "text": "After that, Medigap insurers can turn you down.",
+    "cap": "After that, Medigap insurers can turn you down.",
+    "start": 1.279,
+    "end": 4.095
+   }
+  ]
+ },
+ {
+  "id": "window",
+  "type": "A",
+  "text": [
+   "Your Medigap window starts the month your Part B begins, if you're sixty-five or older.",
+   "Not on your birthday."
+  ],
+  "dur": 7.5,
+  "g0": 4.733333333333333,
+  "sents": [
+   {
+    "text": "Your Medigap window starts the month your Part B begins, if you're sixty-five or older.",
+    "cap": "Your Medigap window starts the month your Part B begins, if you're 65 or older.",
+    "start": 0.25,
+    "end": 5.306
+   },
+   {
+    "text": "Not on your birthday.",
+    "cap": "Not on your birthday.",
+    "start": 5.606,
+    "end": 6.843
+   }
+  ]
+ },
+ {
+  "id": "during",
+  "type": "A",
+  "text": [
+   "For those six months, insurers can't deny you or charge you more because of your health."
+  ],
+  "dur": 5.9,
+  "g0": 12.233333333333334,
+  "sents": [
+   {
+    "text": "For those six months, insurers can't deny you or charge you more because of your health.",
+    "cap": "For those 6 months, insurers can't deny you or charge you more because of your health.",
+    "start": 0.25,
+    "end": 5.242
+   }
+  ]
+ },
+ {
+  "id": "after",
+  "type": "A",
+  "text": [
+   "After that, in most states, they can ask health questions, and say no."
+  ],
+  "dur": 4.766666666666667,
+  "g0": 18.133333333333333,
+  "sents": [
+   {
+    "text": "After that, in most states, they can ask health questions, and say no.",
+    "cap": "After that, in most states, they can ask health questions, and say no.",
+    "start": 0.25,
+    "end": 4.133
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for one Medicare deadline every week.",
+   "And remember:"
+  ],
+  "dur": 4.633333333333334,
+  "g0": 22.9,
+  "sents": [
+   {
+    "text": "Follow for one Medicare deadline every week.",
+    "cap": "Follow for one Medicare deadline every week.",
+    "start": 0.25,
+    "end": 2.853
+   },
+   {
+    "text": "And remember:",
+    "cap": "And remember:",
+    "start": 3.153,
+    "end": 4.134
+   }
+  ]
+ }
+]
