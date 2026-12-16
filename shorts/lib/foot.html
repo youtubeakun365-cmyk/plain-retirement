@@ -1,0 +1,7 @@
+function setScene(sc){SC=sc;A=sc.sents.map(s=>s.start);DUR=sc.dur;$('stage').innerHTML=SCN[sc.id].svg();}
+function render(t){SCN[SC.id].up(t);
+ let cur=null;SC.sents.forEach((l,i)=>{const nx=i<SC.sents.length-1?SC.sents[i+1].start:1e9;if((t>=l.start-0.05||i==0)&&t<nx-0.02)cur=l});
+ const cap=$('cap');if(!cur){cap.innerHTML='';return}
+ const words=cur.cap.split(' ');const p=cl((t-cur.start)/(cur.end-cur.start));const tot=cur.cap.length;let acc=0;
+ cap.innerHTML='<span>'+words.map(w=>{acc+=w.length+1;return acc/tot<=p+0.03?'<b>'+w+'</b>':w}).join(' ')+'</span>';}
+</script></body></html>

@@ -1,0 +1,40 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Your free Medicare checkup can come with a bill.",
+   "Here's why."
+  ]
+ },
+ {
+  "id": "rule",
+  "type": "A",
+  "text": [
+   "Medicare covers a yearly wellness visit at no cost, if your doctor accepts assignment."
+  ]
+ },
+ {
+  "id": "trap",
+  "type": "A",
+  "text": [
+   "But a wellness visit is not a full physical exam.",
+   "If your doctor checks a new problem in the same visit, you may owe a copay or the deductible."
+  ]
+ },
+ {
+  "id": "tip",
+  "type": "A",
+  "text": [
+   "Before the visit, ask what's covered as wellness, and what may be billed."
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for more Medicare and Social Security rules.",
+   "And remember:"
+  ]
+ }
+]

@@ -1,0 +1,40 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Widowed? You could get up to one hundred percent of your spouse's Social Security.",
+   "And you may keep it if you remarry."
+  ]
+ },
+ {
+  "id": "fra",
+  "type": "A",
+  "text": [
+   "At your full retirement age, you can get up to one hundred percent of your spouse's benefit."
+  ]
+ },
+ {
+  "id": "early",
+  "type": "A",
+  "text": [
+   "You can start as early as sixty, but the amount is reduced.",
+   "If you have your own benefit too, you get the higher one, not both."
+  ]
+ },
+ {
+  "id": "remarry",
+  "type": "A",
+  "text": [
+   "And if you remarry after sixty, you keep your survivor benefits."
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for more Medicare and Social Security rules.",
+   "And remember:"
+  ]
+ }
+]

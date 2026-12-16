@@ -1,0 +1,108 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Retired this year? Your Medicare bill may be too high.",
+   "One form can fix it."
+  ],
+  "dur": 5.5,
+  "g0": 0,
+  "sents": [
+   {
+    "text": "Retired this year? Your Medicare bill may be too high.",
+    "cap": "Retired this year? Your Medicare bill may be too high.",
+    "start": 0.04,
+    "end": 3.155
+   },
+   {
+    "text": "One form can fix it.",
+    "cap": "One form can fix it.",
+    "start": 3.455,
+    "end": 4.841
+   }
+  ]
+ },
+ {
+  "id": "why",
+  "type": "A",
+  "text": [
+   "Medicare's extra charge for higher income, called IRMAA, uses your tax return from two years ago."
+  ],
+  "dur": 7.033333333333333,
+  "g0": 5.5,
+  "sents": [
+   {
+    "text": "Medicare's extra charge for higher income, called IRMAA, uses your tax return from two years ago.",
+    "cap": "Medicare's extra charge for higher income, called IRMAA, uses your tax return from 2 years ago.",
+    "start": 0.25,
+    "end": 6.373
+   }
+  ]
+ },
+ {
+  "id": "gap",
+  "type": "A",
+  "text": [
+   "So if you just stopped working, you may be charged for income you no longer have."
+  ],
+  "dur": 5.433333333333334,
+  "g0": 12.533333333333333,
+  "sents": [
+   {
+    "text": "So if you just stopped working, you may be charged for income you no longer have.",
+    "cap": "So if you just stopped working, you may be charged for income you no longer have.",
+    "start": 0.25,
+    "end": 4.794
+   }
+  ]
+ },
+ {
+  "id": "fix",
+  "type": "A",
+  "text": [
+   "File form S S A forty-four, and ask Social Security to use your new income.",
+   "Stopping work counts as a life-changing event."
+  ],
+  "dur": 9.333333333333334,
+  "g0": 17.96666666666667,
+  "sents": [
+   {
+    "text": "File form S S A forty-four, and ask Social Security to use your new income.",
+    "cap": "File form SSA-44, and ask Social Security to use your new income.",
+    "start": 0.25,
+    "end": 5.498
+   },
+   {
+    "text": "Stopping work counts as a life-changing event.",
+    "cap": "Stopping work counts as a life-changing event.",
+    "start": 5.798,
+    "end": 8.699
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for more Medicare and Social Security rules.",
+   "And remember:"
+  ],
+  "dur": 5.033333333333333,
+  "g0": 27.300000000000004,
+  "sents": [
+   {
+    "text": "Follow for more Medicare and Social Security rules.",
+    "cap": "Follow for more Medicare and Social Security rules.",
+    "start": 0.25,
+    "end": 3.258
+   },
+   {
+    "text": "And remember:",
+    "cap": "And remember:",
+    "start": 3.558,
+    "end": 4.539
+   }
+  ]
+ }
+]

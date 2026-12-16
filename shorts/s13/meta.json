@@ -1,0 +1,122 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Claimed Social Security too early?",
+   "You get one do-over."
+  ],
+  "dur": 4.5,
+  "g0": 0,
+  "sents": [
+   {
+    "text": "Claimed Social Security too early?",
+    "cap": "Claimed Social Security too early?",
+    "start": 0.04,
+    "end": 2.173
+   },
+   {
+    "text": "You get one do-over.",
+    "cap": "You get one do-over.",
+    "start": 2.473,
+    "end": 3.839
+   }
+  ]
+ },
+ {
+  "id": "rule",
+  "type": "A",
+  "text": [
+   "Within twelve months of claiming, you can withdraw your application.",
+   "Use form S S A five twenty-one."
+  ],
+  "dur": 6.966666666666667,
+  "g0": 4.5,
+  "sents": [
+   {
+    "text": "Within twelve months of claiming, you can withdraw your application.",
+    "cap": "Within 12 months of claiming, you can withdraw your application.",
+    "start": 0.25,
+    "end": 3.813
+   },
+   {
+    "text": "Use form S S A five twenty-one.",
+    "cap": "Use form SSA-521.",
+    "start": 4.113,
+    "end": 6.331
+   }
+  ]
+ },
+ {
+  "id": "catch",
+  "type": "A",
+  "text": [
+   "The catch: you must pay back every dollar you received,",
+   "including money withheld for Medicare."
+  ],
+  "dur": 6.133333333333334,
+  "g0": 11.466666666666667,
+  "sents": [
+   {
+    "text": "The catch: you must pay back every dollar you received,",
+    "cap": "The catch: you must pay back every dollar you received,",
+    "start": 0.25,
+    "end": 3.237
+   },
+   {
+    "text": "including money withheld for Medicare.",
+    "cap": "including money withheld for Medicare.",
+    "start": 3.387,
+    "end": 5.499
+   }
+  ]
+ },
+ {
+  "id": "then",
+  "type": "A",
+  "text": [
+   "Then it's like you never applied, and your benefit can keep growing.",
+   "But you only get one do-over in your life."
+  ],
+  "dur": 7.2,
+  "g0": 17.6,
+  "sents": [
+   {
+    "text": "Then it's like you never applied, and your benefit can keep growing.",
+    "cap": "Then it's like you never applied, and your benefit can keep growing.",
+    "start": 0.25,
+    "end": 3.962
+   },
+   {
+    "text": "But you only get one do-over in your life.",
+    "cap": "But you only get one do-over in your life.",
+    "start": 4.262,
+    "end": 6.545
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for more Medicare and Social Security rules.",
+   "And remember:"
+  ],
+  "dur": 5.033333333333333,
+  "g0": 24.8,
+  "sents": [
+   {
+    "text": "Follow for more Medicare and Social Security rules.",
+    "cap": "Follow for more Medicare and Social Security rules.",
+    "start": 0.25,
+    "end": 3.258
+   },
+   {
+    "text": "And remember:",
+    "cap": "And remember:",
+    "start": 3.558,
+    "end": 4.539
+   }
+  ]
+ }
+]

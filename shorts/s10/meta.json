@@ -1,0 +1,115 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Three nights in the hospital.",
+   "And Medicare may still not pay for rehab."
+  ],
+  "dur": 4.966666666666667,
+  "g0": 0,
+  "sents": [
+   {
+    "text": "Three nights in the hospital.",
+    "cap": "3 nights in the hospital.",
+    "start": 0.04,
+    "end": 1.661
+   },
+   {
+    "text": "And Medicare may still not pay for rehab.",
+    "cap": "And Medicare may still not pay for rehab.",
+    "start": 1.961,
+    "end": 4.329
+   }
+  ]
+ },
+ {
+  "id": "rule",
+  "type": "A",
+  "text": [
+   "Medicare covers a skilled nursing facility after a three-day inpatient hospital stay."
+  ],
+  "dur": 6.433333333333334,
+  "g0": 4.966666666666667,
+  "sents": [
+   {
+    "text": "Medicare covers a skilled nursing facility after a three-day inpatient hospital stay.",
+    "cap": "Medicare covers a skilled nursing facility after a 3-day inpatient hospital stay.",
+    "start": 0.25,
+    "end": 5.797
+   }
+  ]
+ },
+ {
+  "id": "trap",
+  "type": "A",
+  "text": [
+   "But if you were under observation, you were an outpatient.",
+   "Those days don't count."
+  ],
+  "dur": 5.8,
+  "g0": 11.4,
+  "sents": [
+   {
+    "text": "But if you were under observation, you were an outpatient.",
+    "cap": "But if you were under observation, you were an outpatient.",
+    "start": 0.25,
+    "end": 3.386
+   },
+   {
+    "text": "Those days don't count.",
+    "cap": "Those days don't count.",
+    "start": 3.686,
+    "end": 5.137
+   }
+  ]
+ },
+ {
+  "id": "tip",
+  "type": "A",
+  "text": [
+   "Ask the hospital: am I an inpatient, or under observation?",
+   "After twenty-four hours under observation, they must tell you in writing."
+  ],
+  "dur": 9.333333333333334,
+  "g0": 17.2,
+  "sents": [
+   {
+    "text": "Ask the hospital: am I an inpatient, or under observation?",
+    "cap": "Ask the hospital: am I an inpatient, or under observation?",
+    "start": 0.25,
+    "end": 4.197
+   },
+   {
+    "text": "After twenty-four hours under observation, they must tell you in writing.",
+    "cap": "After 24 hours under observation, they must tell you in writing.",
+    "start": 4.497,
+    "end": 8.678
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for more Medicare and Social Security rules.",
+   "And remember:"
+  ],
+  "dur": 5.033333333333333,
+  "g0": 26.53333333333333,
+  "sents": [
+   {
+    "text": "Follow for more Medicare and Social Security rules.",
+    "cap": "Follow for more Medicare and Social Security rules.",
+    "start": 0.25,
+    "end": 3.258
+   },
+   {
+    "text": "And remember:",
+    "cap": "And remember:",
+    "start": 3.558,
+    "end": 4.539
+   }
+  ]
+ }
+]

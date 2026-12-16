@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Claimed Social Security too early?",
+   "You get one do-over."
+  ]
+ },
+ {
+  "id": "rule",
+  "type": "A",
+  "text": [
+   "Within twelve months of claiming, you can withdraw your application.",
+   "Use form S S A five twenty-one."
+  ]
+ },
+ {
+  "id": "catch",
+  "type": "A",
+  "text": [
+   "The catch: you must pay back every dollar you received,",
+   "including money withheld for Medicare."
+  ]
+ },
+ {
+  "id": "then",
+  "type": "A",
+  "text": [
+   "Then it's like you never applied, and your benefit can keep growing.",
+   "But you only get one do-over in your life."
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for more Medicare and Social Security rules.",
+   "And remember:"
+  ]
+ }
+]

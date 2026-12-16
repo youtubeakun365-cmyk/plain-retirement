@@ -1,0 +1,41 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Have an HSA?",
+   "Stop adding money six months before you sign up for Medicare."
+  ]
+ },
+ {
+  "id": "back",
+  "type": "A",
+  "text": [
+   "Sign up for Medicare after sixty-five, and Part A usually starts up to six months back."
+  ]
+ },
+ {
+  "id": "tax",
+  "type": "A",
+  "text": [
+   "You can't add to an HSA while you have Medicare, and those back months count.",
+   "That can mean a tax penalty."
+  ]
+ },
+ {
+  "id": "tip",
+  "type": "A",
+  "text": [
+   "Claiming Social Security after sixty-five signs you up for Part A automatically.",
+   "Your HSA money can still pay medical costs."
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for more Medicare and Social Security rules.",
+   "And remember:"
+  ]
+ }
+]

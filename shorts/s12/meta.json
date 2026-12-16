@@ -1,0 +1,108 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Widowed? You could get up to one hundred percent of your spouse's Social Security.",
+   "And you may keep it if you remarry."
+  ],
+  "dur": 7.5,
+  "g0": 0,
+  "sents": [
+   {
+    "text": "Widowed? You could get up to one hundred percent of your spouse's Social Security.",
+    "cap": "Widowed? You could get up to 100% of your spouse's Social Security.",
+    "start": 0.04,
+    "end": 4.648
+   },
+   {
+    "text": "And you may keep it if you remarry.",
+    "cap": "And you may keep it if you remarry.",
+    "start": 4.948,
+    "end": 6.847
+   }
+  ]
+ },
+ {
+  "id": "fra",
+  "type": "A",
+  "text": [
+   "At your full retirement age, you can get up to one hundred percent of your spouse's benefit."
+  ],
+  "dur": 6.0,
+  "g0": 7.5,
+  "sents": [
+   {
+    "text": "At your full retirement age, you can get up to one hundred percent of your spouse's benefit.",
+    "cap": "At your full retirement age, you can get up to 100% of your spouse's benefit.",
+    "start": 0.25,
+    "end": 5.349
+   }
+  ]
+ },
+ {
+  "id": "early",
+  "type": "A",
+  "text": [
+   "You can start as early as sixty, but the amount is reduced.",
+   "If you have your own benefit too, you get the higher one, not both."
+  ],
+  "dur": 8.466666666666667,
+  "g0": 13.5,
+  "sents": [
+   {
+    "text": "You can start as early as sixty, but the amount is reduced.",
+    "cap": "You can start as early as 60, but the amount is reduced.",
+    "start": 0.25,
+    "end": 3.877
+   },
+   {
+    "text": "If you have your own benefit too, you get the higher one, not both.",
+    "cap": "If you have your own benefit too, you get the higher one, not both.",
+    "start": 4.177,
+    "end": 7.803
+   }
+  ]
+ },
+ {
+  "id": "remarry",
+  "type": "A",
+  "text": [
+   "And if you remarry after sixty, you keep your survivor benefits."
+  ],
+  "dur": 4.566666666666666,
+  "g0": 21.96666666666667,
+  "sents": [
+   {
+    "text": "And if you remarry after sixty, you keep your survivor benefits.",
+    "cap": "And if you remarry after 60, you keep your survivor benefits.",
+    "start": 0.25,
+    "end": 3.919
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for more Medicare and Social Security rules.",
+   "And remember:"
+  ],
+  "dur": 5.033333333333333,
+  "g0": 26.533333333333335,
+  "sents": [
+   {
+    "text": "Follow for more Medicare and Social Security rules.",
+    "cap": "Follow for more Medicare and Social Security rules.",
+    "start": 0.25,
+    "end": 3.258
+   },
+   {
+    "text": "And remember:",
+    "cap": "And remember:",
+    "start": 3.558,
+    "end": 4.539
+   }
+  ]
+ }
+]

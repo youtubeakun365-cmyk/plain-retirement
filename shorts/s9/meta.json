@@ -1,0 +1,108 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Your free Medicare checkup can come with a bill.",
+   "Here's why."
+  ],
+  "dur": 4.6,
+  "g0": 0,
+  "sents": [
+   {
+    "text": "Your free Medicare checkup can come with a bill.",
+    "cap": "Your free Medicare checkup can come with a bill.",
+    "start": 0.04,
+    "end": 2.685
+   },
+   {
+    "text": "Here's why.",
+    "cap": "Here's why.",
+    "start": 2.985,
+    "end": 3.967
+   }
+  ]
+ },
+ {
+  "id": "rule",
+  "type": "A",
+  "text": [
+   "Medicare covers a yearly wellness visit at no cost, if your doctor accepts assignment."
+  ],
+  "dur": 6.366666666666666,
+  "g0": 4.6,
+  "sents": [
+   {
+    "text": "Medicare covers a yearly wellness visit at no cost, if your doctor accepts assignment.",
+    "cap": "Medicare covers a yearly wellness visit at no cost, if your doctor accepts assignment.",
+    "start": 0.25,
+    "end": 5.711
+   }
+  ]
+ },
+ {
+  "id": "trap",
+  "type": "A",
+  "text": [
+   "But a wellness visit is not a full physical exam.",
+   "If your doctor checks a new problem in the same visit, you may owe a copay or the deductible."
+  ],
+  "dur": 9.833333333333334,
+  "g0": 10.966666666666665,
+  "sents": [
+   {
+    "text": "But a wellness visit is not a full physical exam.",
+    "cap": "But a wellness visit is not a full physical exam.",
+    "start": 0.25,
+    "end": 3.343
+   },
+   {
+    "text": "If your doctor checks a new problem in the same visit, you may owe a copay or the deductible.",
+    "cap": "If your doctor checks a new problem in the same visit, you may owe a copay or the deductible.",
+    "start": 3.643,
+    "end": 9.19
+   }
+  ]
+ },
+ {
+  "id": "tip",
+  "type": "A",
+  "text": [
+   "Before the visit, ask what's covered as wellness, and what may be billed."
+  ],
+  "dur": 4.6,
+  "g0": 20.799999999999997,
+  "sents": [
+   {
+    "text": "Before the visit, ask what's covered as wellness, and what may be billed.",
+    "cap": "Before the visit, ask what's covered as wellness, and what may be billed.",
+    "start": 0.25,
+    "end": 3.941
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for more Medicare and Social Security rules.",
+   "And remember:"
+  ],
+  "dur": 5.033333333333333,
+  "g0": 25.4,
+  "sents": [
+   {
+    "text": "Follow for more Medicare and Social Security rules.",
+    "cap": "Follow for more Medicare and Social Security rules.",
+    "start": 0.25,
+    "end": 3.258
+   },
+   {
+    "text": "And remember:",
+    "cap": "And remember:",
+    "start": 3.558,
+    "end": 4.539
+   }
+  ]
+ }
+]

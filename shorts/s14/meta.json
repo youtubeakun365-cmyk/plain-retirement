@@ -1,0 +1,115 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Have an HSA?",
+   "Stop adding money six months before you sign up for Medicare."
+  ],
+  "dur": 5.5,
+  "g0": 0,
+  "sents": [
+   {
+    "text": "Have an HSA?",
+    "cap": "Have an HSA?",
+    "start": 0.04,
+    "end": 1.299
+   },
+   {
+    "text": "Stop adding money six months before you sign up for Medicare.",
+    "cap": "Stop adding money 6 months before you sign up for Medicare.",
+    "start": 1.599,
+    "end": 4.863
+   }
+  ]
+ },
+ {
+  "id": "back",
+  "type": "A",
+  "text": [
+   "Sign up for Medicare after sixty-five, and Part A usually starts up to six months back."
+  ],
+  "dur": 6.333333333333333,
+  "g0": 5.5,
+  "sents": [
+   {
+    "text": "Sign up for Medicare after sixty-five, and Part A usually starts up to six months back.",
+    "cap": "Sign up for Medicare after 65, and Part A usually starts up to 6 months back.",
+    "start": 0.25,
+    "end": 5.669
+   }
+  ]
+ },
+ {
+  "id": "tax",
+  "type": "A",
+  "text": [
+   "You can't add to an HSA while you have Medicare, and those back months count.",
+   "That can mean a tax penalty."
+  ],
+  "dur": 7.233333333333333,
+  "g0": 11.833333333333332,
+  "sents": [
+   {
+    "text": "You can't add to an HSA while you have Medicare, and those back months count.",
+    "cap": "You can't add to an HSA while you have Medicare, and those back months count.",
+    "start": 0.25,
+    "end": 4.709
+   },
+   {
+    "text": "That can mean a tax penalty.",
+    "cap": "That can mean a tax penalty.",
+    "start": 5.009,
+    "end": 6.587
+   }
+  ]
+ },
+ {
+  "id": "tip",
+  "type": "A",
+  "text": [
+   "Claiming Social Security after sixty-five signs you up for Part A automatically.",
+   "Your HSA money can still pay medical costs."
+  ],
+  "dur": 9.6,
+  "g0": 19.066666666666666,
+  "sents": [
+   {
+    "text": "Claiming Social Security after sixty-five signs you up for Part A automatically.",
+    "cap": "Claiming Social Security after 65 signs you up for Part A automatically.",
+    "start": 0.25,
+    "end": 5.541
+   },
+   {
+    "text": "Your HSA money can still pay medical costs.",
+    "cap": "Your HSA money can still pay medical costs.",
+    "start": 5.841,
+    "end": 8.934
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for more Medicare and Social Security rules.",
+   "And remember:"
+  ],
+  "dur": 5.033333333333333,
+  "g0": 28.666666666666664,
+  "sents": [
+   {
+    "text": "Follow for more Medicare and Social Security rules.",
+    "cap": "Follow for more Medicare and Social Security rules.",
+    "start": 0.25,
+    "end": 3.258
+   },
+   {
+    "text": "And remember:",
+    "cap": "And remember:",
+    "start": 3.558,
+    "end": 4.539
+   }
+  ]
+ }
+]

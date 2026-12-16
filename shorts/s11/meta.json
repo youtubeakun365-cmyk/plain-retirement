@@ -1,0 +1,105 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Your Social Security check comes on a Wednesday.",
+   "Your birthday decides which one."
+  ],
+  "dur": 5.6,
+  "g0": 0,
+  "sents": [
+   {
+    "text": "Your Social Security check comes on a Wednesday.",
+    "cap": "Your Social Security check comes on a Wednesday.",
+    "start": 0.04,
+    "end": 2.771
+   },
+   {
+    "text": "Your birthday decides which one.",
+    "cap": "Your birthday decides which one.",
+    "start": 3.071,
+    "end": 4.948
+   }
+  ]
+ },
+ {
+  "id": "days",
+  "type": "A",
+  "text": [
+   "Born on the first to the tenth? Second Wednesday.",
+   "Eleventh to the twentieth? Third Wednesday.",
+   "Twenty-first or later? Fourth Wednesday."
+  ],
+  "dur": 9.266666666666667,
+  "g0": 5.6,
+  "sents": [
+   {
+    "text": "Born on the first to the tenth? Second Wednesday.",
+    "cap": "Born on the 1st to the 10th? 2nd Wednesday.",
+    "start": 0.25,
+    "end": 3.109
+   },
+   {
+    "text": "Eleventh to the twentieth? Third Wednesday.",
+    "cap": "11th to the 20th? 3rd Wednesday.",
+    "start": 3.409,
+    "end": 5.926
+   },
+   {
+    "text": "Twenty-first or later? Fourth Wednesday.",
+    "cap": "21st or later? 4th Wednesday.",
+    "start": 6.226,
+    "end": 8.615
+   }
+  ]
+ },
+ {
+  "id": "late",
+  "type": "A",
+  "text": [
+   "And benefits are paid a month behind.",
+   "July's benefit arrives in August."
+  ],
+  "dur": 5.666666666666667,
+  "g0": 14.866666666666667,
+  "sents": [
+   {
+    "text": "And benefits are paid a month behind.",
+    "cap": "And benefits are paid a month behind.",
+    "start": 0.25,
+    "end": 2.447
+   },
+   {
+    "text": "July's benefit arrives in August.",
+    "cap": "July's benefit arrives in August.",
+    "start": 2.747,
+    "end": 5.009
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for more Medicare and Social Security rules.",
+   "And remember:"
+  ],
+  "dur": 5.033333333333333,
+  "g0": 20.533333333333335,
+  "sents": [
+   {
+    "text": "Follow for more Medicare and Social Security rules.",
+    "cap": "Follow for more Medicare and Social Security rules.",
+    "start": 0.25,
+    "end": 3.258
+   },
+   {
+    "text": "And remember:",
+    "cap": "And remember:",
+    "start": 3.558,
+    "end": 4.539
+   }
+  ]
+ }
+]

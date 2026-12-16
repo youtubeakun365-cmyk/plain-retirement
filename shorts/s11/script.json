@@ -1,0 +1,35 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Your Social Security check comes on a Wednesday.",
+   "Your birthday decides which one."
+  ]
+ },
+ {
+  "id": "days",
+  "type": "A",
+  "text": [
+   "Born on the first to the tenth? Second Wednesday.",
+   "Eleventh to the twentieth? Third Wednesday.",
+   "Twenty-first or later? Fourth Wednesday."
+  ]
+ },
+ {
+  "id": "late",
+  "type": "A",
+  "text": [
+   "And benefits are paid a month behind.",
+   "July's benefit arrives in August."
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for more Medicare and Social Security rules.",
+   "And remember:"
+  ]
+ }
+]

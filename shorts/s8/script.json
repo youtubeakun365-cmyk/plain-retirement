@@ -1,0 +1,40 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Retired this year? Your Medicare bill may be too high.",
+   "One form can fix it."
+  ]
+ },
+ {
+  "id": "why",
+  "type": "A",
+  "text": [
+   "Medicare's extra charge for higher income, called IRMAA, uses your tax return from two years ago."
+  ]
+ },
+ {
+  "id": "gap",
+  "type": "A",
+  "text": [
+   "So if you just stopped working, you may be charged for income you no longer have."
+  ]
+ },
+ {
+  "id": "fix",
+  "type": "A",
+  "text": [
+   "File form S S A forty-four, and ask Social Security to use your new income.",
+   "Stopping work counts as a life-changing event."
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for more Medicare and Social Security rules.",
+   "And remember:"
+  ]
+ }
+]

@@ -1,0 +1,135 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#F4F1EA;font-family:'DejaVu Sans',Arial,sans-serif}
+svg{position:absolute;left:0;top:0}
+#cap{position:absolute;left:60px;right:60px;bottom:390px;text-align:center;font:800 56px/1.32 'DejaVu Sans',Arial;color:#fff}
+#cap span{background:#0F2A44;padding:8px 22px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#cap b{color:#E2B547}
+.logo{position:absolute;top:70px;left:50%;transform:translateX(-50%);background:#0F2A44;padding:6px 18px 6px 6px;border-radius:40px;display:flex;align-items:center;gap:12px;font:700 26px Georgia,'DejaVu Serif',serif;color:#F4F1EA}
+.logo img{width:50px;height:50px;border-radius:50%}
+</style></head><body>
+<svg id="stage" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<div class="logo"><img src="file:///home/user/channel-pensiun/logo/plain-retirement.svg">Plain Retirement</div>
+<div id="cap"></div>
+<script>
+const NAVY='#0F2A44',CREAM='#F4F1EA',GREEN='#3FB37F',GOLD='#E2B547',RED='#C0392B',BLUE='#5E7FA3',INK='#33475B';
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const eo=x=>1-Math.pow(1-cl(x),3);
+const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const seg=(t,a,d)=>cl((t-a)/d);
+let SC=null,A=[],DUR=0;
+// pop: element whose inner content is centred at 0,0 (wrapped in translate group)
+function pop(id,t,t0,d=0.45){const e=$(id);if(!e)return 0;const p=seg(t,t0,d);e.setAttribute('transform',`scale(${back(p)})`);e.setAttribute('opacity',cl(p*3));return p}
+function fade(id,t,t0,d=0.4,t1=1e9,d1=0.3){const e=$(id);const v=eo(seg(t,t0,d))*(1-eo(seg(t,t1,d1)));e.setAttribute('opacity',v);return v}
+function slide(id,t,t0,dx=0,dy=40,d=0.5){const e=$(id);const p=eo(seg(t,t0,d));e.setAttribute('transform',`translate(${dx*(1-p)},${dy*(1-p)})`);e.setAttribute('opacity',p);return p}
+const G=(id,x,y,inner)=>`<g transform="translate(${x},${y})"><g id="${id}" opacity="0">${inner}</g></g>`;
+const T=(x,y,s,txt,o={})=>`<text x="${x}" y="${y}" font-size="${s}" text-anchor="${o.a||'middle'}" font-weight="${o.w||700}" fill="${o.f||NAVY}" ${o.fam?`font-family="${o.fam}"`:''}>${txt}</text>`;
+const SERIF="Georgia,'DejaVu Serif',serif";
+const card=(w,h,fill='#fff',st=NAVY)=>`<rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="22" fill="${fill}" stroke="${st}" stroke-width="5"/>`;
+const header=(txt,y=170)=>G('hdr',960,y,T(0,0,64,txt,{fam:SERIF}));
+const badge=(txt,col=GOLD)=>`<rect x="-120" y="-42" width="240" height="84" rx="42" fill="${col}"/>${T(0,16,44,txt,{f:NAVY})}`;
+function counter(id,a,b,p,pre='$',dec=0){const v=a+(b-a)*eo(p);$(id).textContent=pre+v.toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})}
+// ---------- character (sitting) ----------
+const charSit=`<g id="char"><rect x="-130" y="-60" width="260" height="300" rx="30" fill="#8C6A4A"/>
+<path d="M-115,190 L-105,-10 Q0,-60 105,-10 L115,190 Z" fill="${BLUE}"/><path d="M-20,-35 L0,40 L20,-35 Z" fill="#fff"/>
+<g id="head">${''}<rect x="-22" y="40" width="44" height="50" fill="#E9B98F"/><circle r="88" fill="#F2C9A0"/>
+<ellipse cx="-88" cy="8" rx="14" ry="22" fill="#E9B98F"/><ellipse cx="88" cy="8" rx="14" ry="22" fill="#E9B98F"/>
+<path d="M-86,-20 Q-90,-95 -20,-92 Q0,-70 20,-92 Q90,-95 86,-20 Q80,-60 50,-70 Q0,-55 -50,-70 Q-80,-60 -86,-20 Z" fill="#D9D9D9"/>
+<path id="browL" d="M-58,-38 L-22,-42" stroke="#9A9A9A" stroke-width="8" stroke-linecap="round"/><path id="browR" d="M22,-42 L58,-38" stroke="#9A9A9A" stroke-width="8" stroke-linecap="round"/>
+<ellipse id="eyeL" cx="-38" cy="-8" rx="9" ry="11" fill="${NAVY}"/><ellipse id="eyeR" cx="38" cy="-8" rx="9" ry="11" fill="${NAVY}"/>
+<g fill="none" stroke="${NAVY}" stroke-width="5"><circle cx="-38" cy="-8" r="27"/><circle cx="38" cy="-8" r="27"/><line x1="-11" y1="-8" x2="11" y2="-8"/></g>
+<path d="M-6,8 Q0,28 8,22" fill="none" stroke="#C99670" stroke-width="5" stroke-linecap="round"/>
+<path id="mouth" d="M-28,48 Q0,58 28,48" fill="${NAVY}" stroke="${NAVY}" stroke-width="6" stroke-linecap="round"/></g>
+<g id="armL"><path d="M0,0 L-30,150" stroke="${BLUE}" stroke-width="44" stroke-linecap="round"/><circle cx="-30" cy="160" r="26" fill="#F2C9A0"/></g>
+<g id="armR"><path d="M0,0 L30,150" stroke="${BLUE}" stroke-width="44" stroke-linecap="round"/><circle cx="30" cy="160" r="26" fill="#F2C9A0"/></g></g>`;
+function face(state,k){const m=$('mouth'),bl=$('browL'),br=$('browR'),eL=$('eyeL'),eR=$('eyeR');
+ eL.setAttribute('ry',11);eR.setAttribute('ry',11);eL.setAttribute('rx',9);eR.setAttribute('rx',9);
+ if(state=='happy'){m.setAttribute('d',`M-40,40 Q0,${40+46*k} 40,40 Q0,${40+10*k} -40,40Z`);bl.setAttribute('d',`M-58,${-42-8*k} L-22,${-46-8*k}`);br.setAttribute('d',`M22,${-46-8*k} L58,${-42-8*k}`);}
+ else if(state=='shock'){const r=10+22*k;m.setAttribute('d',`M0,${48-r} a${r*0.75},${r} 0 1 0 0.1,0Z`);bl.setAttribute('d',`M-58,${-48-14*k} L-22,${-54-18*k}`);br.setAttribute('d',`M22,${-54-18*k} L58,${-48-14*k}`);eL.setAttribute('ry',11+5*k);eR.setAttribute('ry',11+5*k);eL.setAttribute('rx',9-2*k);eR.setAttribute('rx',9-2*k);}
+ else if(state=='squint'){m.setAttribute('d','M-24,50 Q0,46 24,50');bl.setAttribute('d','M-58,-34 L-22,-30');br.setAttribute('d','M22,-44 L58,-46');eL.setAttribute('ry',5);}
+ else {m.setAttribute('d','M-28,48 Q0,58 28,48');bl.setAttribute('d','M-58,-38 L-22,-42');br.setAttribute('d','M22,-42 L58,-38');}}
+const room=`<rect width="1920" height="1080" fill="${CREAM}"/><rect y="700" width="1920" height="380" fill="#E8E1D3"/>
+<g transform="translate(150,170)"><rect width="330" height="240" rx="14" fill="#CFE6F2" stroke="${NAVY}" stroke-width="8"/><line x1="165" y1="0" x2="165" y2="240" stroke="${NAVY}" stroke-width="6"/><line x1="0" y1="120" x2="330" y2="120" stroke="${NAVY}" stroke-width="6"/><circle cx="250" cy="65" r="30" fill="${GOLD}"/></g>
+<g transform="translate(860,220)"><circle r="62" fill="#fff" stroke="${NAVY}" stroke-width="8"/><line id="hand1" x1="0" y1="0" x2="0" y2="-40" stroke="${NAVY}" stroke-width="6" stroke-linecap="round"/><line x1="0" y1="0" x2="28" y2="0" stroke="${NAVY}" stroke-width="7" stroke-linecap="round"/></g>`;
+const table=`<rect x="80" y="745" width="1000" height="34" rx="10" fill="#B88A5A"/><rect x="130" y="779" width="26" height="300" fill="#9C7247"/><rect x="1004" y="779" width="26" height="300" fill="#9C7247"/>
+<g transform="translate(860,700)"><rect x="-30" y="-10" width="60" height="55" rx="8" fill="#fff" stroke="${NAVY}" stroke-width="5"/><path d="M30,5 q22,0 22,18 q0,18 -22,18" fill="none" stroke="${NAVY}" stroke-width="5"/></g>`;
+// confetti
+const CF=[];for(let i=0;i<46;i++)CF.push({x:1440+(Math.sin(i*12.9)*100),vx:Math.sin(i*7.3)*450,vy:-500-Math.abs(Math.sin(i*3.1))*600,c:[GREEN,GOLD,BLUE,'#E07A5F'][i%4],r:i*37});
+function confetti(t,t0){const ct=t-t0;CF.forEach((c,i)=>{const e=$('cf'+i);if(!e)return;if(ct<0||ct>2.2){e.setAttribute('opacity',0);return}
+ const x=c.x+c.vx*ct*0.5,y=320+c.vy*ct*0.6+700*ct*ct;e.setAttribute('opacity',1-ct/2.2);e.setAttribute('transform',`translate(${x},${y}) rotate(${c.r+ct*400})`)})}
+const confettiSVG=CF.map((c,i)=>`<rect id="cf${i}" width="16" height="9" fill="${c.c}" opacity="0"/>`).join('');
+// ---------- icons ----------
+const icPill=`<rect x="-60" y="-25" width="120" height="50" rx="25" fill="#fff" stroke="${NAVY}" stroke-width="6" transform="rotate(-30)"/><path d="M0,-25 L0,25" stroke="${NAVY}" stroke-width="6" transform="rotate(-30)"/><path d="M-60,-25 h60 v50 h-35 a25,25 0 0 1 -25,-25z" fill="${RED}" transform="rotate(-30)" opacity=".85"/>`;
+const icChart=`<rect x="-60" y="10" width="30" height="40" fill="${BLUE}"/><rect x="-15" y="-15" width="30" height="65" fill="${GOLD}"/><rect x="30" y="-50" width="30" height="100" fill="${RED}"/><path d="M-70,0 L-10,-40 L20,-25 L70,-70" stroke="${NAVY}" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+const icDoc=`<rect x="-50" y="-65" width="100" height="130" rx="10" fill="#fff" stroke="${NAVY}" stroke-width="6"/><text x="0" y="22" font-size="64" font-weight="800" text-anchor="middle" fill="${RED}">%</text><rect x="-30" y="-45" width="60" height="9" rx="4" fill="#ccc"/>`;
+const icWallet=`<rect x="-70" y="-45" width="140" height="95" rx="14" fill="#8C6A4A" stroke="${NAVY}" stroke-width="6"/><rect x="25" y="-15" width="50" height="34" rx="8" fill="${GOLD}" stroke="${NAVY}" stroke-width="5"/><circle cx="42" cy="2" r="6" fill="${NAVY}"/>`;
+const icCart=`<path d="M-110,-70 L-80,-70 L-50,40 L80,40 L105,-40 L-70,-40" fill="none" stroke="${NAVY}" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-35" cy="75" r="16" fill="${NAVY}"/><circle cx="65" cy="75" r="16" fill="${NAVY}"/><rect x="-45" y="-90" width="50" height="60" rx="6" fill="${GREEN}"/><circle cx="40" cy="-65" r="34" fill="#E07A5F"/><rect x="-10" y="-120" width="34" height="90" rx="6" fill="${GOLD}"/>`;
+const tag=(txt)=>`<path d="M-80,-30 L60,-30 L90,0 L60,30 L-80,30 Z" fill="${GOLD}" stroke="${NAVY}" stroke-width="5"/><circle cx="62" cy="0" r="7" fill="${NAVY}"/>${T(-10,12,32,txt)}`;
+const up=(c=RED,s=1)=>`<g transform="scale(${s})"><path d="M0,-50 L35,-10 L12,-10 L12,45 L-12,45 L-12,-10 L-35,-10Z" fill="${c}"/></g>`;
+const cal=(m,y)=>`<rect x="-110" y="-110" width="220" height="220" rx="20" fill="#fff" stroke="${NAVY}" stroke-width="6"/><rect x="-110" y="-110" width="220" height="70" rx="20" fill="${RED}"/><rect x="-110" y="-60" width="220" height="20" fill="${RED}"/>${T(0,-62,36,m,{f:'#fff'})}${T(0,50,64,y)}`;
+const MAUVE='#A35D7A';
+const ML=(lines,x,y,s,gap,o={})=>lines.map((l,i)=>T(x,y+i*gap,s,l,o)).join('');
+const charW=charSit.split(BLUE).join(MAUVE).replace(/<path d="M-86,-20 Q-90,-95[^>]*>/,`<path d="M-104,60 Q-120,-104 0,-108 Q120,-104 104,60 Q96,10 84,-36 Q40,-70 -10,-62 Q-60,-58 -84,-36 Q-96,10 -104,60 Z" fill="#CFCFCF"/><circle cx="-90" cy="40" r="9" fill="${GOLD}"/><circle cx="90" cy="40" r="9" fill="${GOLD}"/>`);
+function charAnim(t,st,k){const bob=Math.sin(t*2.2)*4,sh=st=='shock'?k:0;
+ $('armL').setAttribute('transform',`translate(-100,${10+bob}) rotate(${10+35*sh})`);$('armR').setAttribute('transform',`translate(100,${10+bob}) rotate(${-10-35*sh})`);
+ $('head').setAttribute('transform',`translate(0,${-140+bob*1.3-sh*12}) rotate(${st=='squint'?8:Math.sin(t*1.3)*2})`);face(st,k);
+ if(((t%3.1)<0.12)&&st!='squint'&&st!='shock'){$('eyeL').setAttribute('ry',1.5);$('eyeR').setAttribute('ry',1.5);}}
+const pill=(w,txt,bg=NAVY,fg=CREAM,s=36,h=90)=>`<rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="${h/2}" fill="${bg}"/>${T(0,s*0.36,s,txt,{f:fg})}`;
+const box=(w,h,fill,st,lab,s=30,fg=NAVY)=>`<rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="16" fill="${fill}" stroke="${st}" stroke-width="5"/>${lab?T(0,s*0.36,s,lab,{f:fg}):''}`;
+const stamp=(txt,w=460,s=80)=>`<g transform="rotate(-8)"><rect x="${-w/2}" y="-70" width="${w}" height="140" rx="16" fill="${CREAM}" fill-opacity=".85" stroke="${RED}" stroke-width="10"/>${T(0,s*0.36,s,txt,{f:RED,w:800})}</g>`;
+const BG=`<rect width="1920" height="1080" fill="${CREAM}"/>`;
+
+const cal2=(m,b,bs)=>`<rect x="-110" y="-110" width="220" height="220" rx="20" fill="#fff" stroke="${NAVY}" stroke-width="6"/><rect x="-110" y="-110" width="220" height="70" rx="20" fill="${RED}"/><rect x="-110" y="-60" width="220" height="20" fill="${RED}"/>${T(0,-62,34,m,{f:'#fff'})}${b}`;
+const bld=(x=0)=>`<g transform="translate(${x},0)"><rect x="-60" y="-80" width="120" height="150" fill="${BLUE}" stroke="${NAVY}" stroke-width="5"/>${[0,1,2].map(r=>[0,1].map(c=>`<rect x="${-40+c*50}" y="${-62+r*42}" width="30" height="26" fill="#CFE6F2"/>`).join('')).join('')}</g>`;
+const doc=(lab,sub)=>`<rect x="-80" y="-100" width="160" height="200" rx="12" fill="#fff" stroke="${NAVY}" stroke-width="5"/>${[0,1,2,3].map(i=>`<rect x="-55" y="${-55+i*30}" width="${i==3?60:110}" height="10" rx="5" fill="#ccc"/>`).join('')}${T(0,140,30,lab)}${T(0,178,24,sub,{w:400,f:INK})}`;
+
+const BGV=`<rect width="1080" height="1920" fill="${CREAM}"/>`;
+const MINT='#E3F3EA';
+const FLOOR=(y)=>`<rect y="${y}" width="1080" height="${1920-y}" fill="#E8E1D3"/>`;
+const HDR=(txt,col=NAVY,fg=GOLD)=>G('hdr',540,290,pill(Math.min(1000,txt.length*38+140),txt,col,fg,52,124));
+const show=id=>{const e=$(id);if(e){e.setAttribute('opacity',1);e.setAttribute('transform','')}};
+const gstamp=(txt,w=460,s=84)=>`<g transform="rotate(-8)"><rect x="${-w/2}" y="-68" width="${w}" height="136" rx="16" fill="${CREAM}" fill-opacity=".9" stroke="${GREEN}" stroke-width="10"/>${T(0,s*0.36,s,txt,{f:GREEN,w:800})}</g>`;
+const row=(txt)=>`<rect x="-440" y="-62" width="880" height="124" rx="20" fill="#fff" stroke="${NAVY}" stroke-width="5"/><circle cx="-360" cy="0" r="40" fill="${GREEN}"/><path d="M-380,2 L-366,16 L-338,-14" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${T(-300,16,46,txt,{a:'start'})}`;
+// ---- shared Shorts helpers (S8+) ----
+const fit=(txt,w,s)=>Math.min(s,Math.floor(w/(String(txt).replace(/<[^>]*>/g,'').length*0.64)));
+const fpill=(w,txt,bg,fg,s,h)=>pill(w,txt,bg,fg,fit(txt,w-70,s),h);
+const at=(x,y,inner,s=1)=>`<g transform="translate(${x},${y}) scale(${s})">${inner}</g>`;
+const ICON={check:`<path d="M-20,2 L-6,16 L22,-14" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+ x:`<path d="M-14,-14 L14,14 M14,-14 L-14,14" stroke="#fff" stroke-width="10" stroke-linecap="round"/>`,
+ usd:`<text x="0" y="17" font-size="48" font-weight="900" text-anchor="middle" fill="#fff">$</text>`};
+const rowI=(txt,icon='check',col=GREEN,s=46)=>`<rect x="-440" y="-62" width="880" height="124" rx="20" fill="#fff" stroke="${NAVY}" stroke-width="5"/><circle cx="-360" cy="0" r="40" fill="${col}"/><g transform="translate(-360,0)">${ICON[icon]}</g>${T(-300,fit(txt,720,s)*0.36,fit(txt,720,s),txt,{a:'start'})}`;
+const xrow=(txt,s)=>rowI(txt,'x',RED,s);
+const arrowR=(x,y,len=120,col=NAVY)=>`<path d="M${x},${y} h${len-30}" stroke="${col}" stroke-width="14" stroke-linecap="round"/><path d="M${x+len},${y} l-40,-30 v60z" fill="${col}"/>`;
+const bubble=(w,h,lines,s=46)=>`<rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="40" fill="#fff" stroke="${NAVY}" stroke-width="6"/><path d="M-40,${h/2-3} l30,50 l20,-50z" fill="#fff" stroke="${NAVY}" stroke-width="6" stroke-linejoin="round"/><rect x="-44" y="${h/2-8}" width="58" height="12" fill="#fff"/>`+ML(lines,0,-((lines.length-1)*s*1.25)/2+s*0.36,s,s*1.25);
+const note=(id,y,txt,s=32)=>`<g id="${id}" opacity="0">${T(540,y,s,txt,{w:400,f:INK})}</g>`;
+// Hook: o={bg,big,extra,cx,cy,cs,s0,s1}. Everything visible at t=0.
+const hookArt=o=>o.bg+`<g id="h0">${o.big}</g>`+o.extra+at(o.cx,o.cy,charW,o.cs||0.75);
+const HOOK=o=>({svg:()=>hookArt(o),up:t=>{charAnim(t,(A.length>1&&t>=A[1])?(o.s1||o.s0):o.s0,1);const s=1+0.025*Math.sin(t*5);$('h0').setAttribute('transform',`translate(540,640) scale(${s}) translate(-540,-640)`);}});
+// CTA: ends by fading back to the hook visual (loop)
+const CTA=(o,lab)=>({svg:()=>BGV+G('lg',540,500,`<image href="file:///home/user/channel-pensiun/logo/plain-retirement.svg" x="-140" y="-140" width="280" height="280"/>`)+
+ G('nm',540,730,T(0,0,68,'Plain Retirement',{fam:SERIF}))+G('fl',540,900,pill(980,lab,GOLD,NAVY,40,112))+`<g id="rem" opacity="0">${hookArt(o)}</g>`,
+ up:t=>{show('lg');show('nm');pop('fl',t,A[0]+0.4);const v=fade('rem',t,A[1]+0.2,0.35);if(v>0)charAnim(t,o.s0,1);}});
+const bigTxt=(a,b,ca=GREEN,cb=NAVY,sa=400,sb=130)=>`<text x="540" y="700" font-size="${sa}" font-weight="900" text-anchor="middle" fill="${ca}">${a}</text>`+(b?`<text x="540" y="850" font-size="${sb}" font-weight="900" text-anchor="middle" fill="${cb}">${b}</text>`:'');
+const hpill=(txt,bg=NAVY,fg='#fff',w=940)=>at(540,970,fpill(w,txt,bg,fg,48,106));
+const hstamp=(txt,red=true,w=440,s=90)=>at(330,1190,red?stamp(txt,w,fit(txt,w-60,s)):gstamp(txt,w,fit(txt,w-60,s)));
+const MINTBG=`<rect width="1080" height="1920" fill="${MINT}"/>`+FLOOR(1150);
+const ROSE='#F7E3E0';const ROSEBG=`<rect width="1080" height="1920" fill="${ROSE}"/>`+FLOOR(1150);
+const SKY='#E1ECF5';const SKYBG=`<rect width="1080" height="1920" fill="${SKY}"/>`+FLOOR(1150);
+const CTA_MED='Medicare & Social Security rules';
+
+const HO={bg:SKYBG,big:at(540,600,cal2('PAYDAY',T(0,50,84,'WED')),2.2),extra:hpill('2nd, 3rd or 4th Wednesday?')+hstamp('PAYDAY',false,400,90),cx:830,cy:1185,s0:'squint',s1:'happy'};
+const prow=(l,r)=>`<rect x="-440" y="-70" width="880" height="140" rx="22" fill="#fff" stroke="${NAVY}" stroke-width="5"/>`+T(-400,16,46,l,{a:'start'})+at(230,0,pill(340,r,GOLD,NAVY,44,96));
+const SCN={hook:HOOK(HO),
+days:{svg:()=>BGV+HDR('BIRTHDAY → PAYDAY')+G('r0',540,520,prow('Born 1st–10th','2nd Wed'))+G('r1',540,700,prow('Born 11th–20th','3rd Wed'))+G('r2',540,880,prow('Born 21st–31st','4th Wed')),
+ up:t=>{show('hdr');show('r0');pop('r1',t,A[1]);pop('r2',t,A[2]);}},
+late:{svg:()=>BGV+HDR('ONE MONTH BEHIND')+G('c1',280,640,at(0,0,cal2('JULY',T(0,50,48,'benefit')),1.4))+`<g id="ar" opacity="0">${arrowR(470,640,140)}</g>`+
+ G('c2',800,640,at(0,0,cal2('AUGUST',T(0,50,48,'paid',{f:GREEN})),1.4))+note('ex',960,'Started before May 1997, or get SSI? Different dates.',34),
+ up:t=>{show('hdr');show('c1');fade('ar',t,A[1]);pop('c2',t,A[1]+0.3);fade('ex',t,A[1]+1.2);}},
+cta:CTA(HO,CTA_MED)};
+
+function setScene(sc){SC=sc;A=sc.sents.map(s=>s.start);DUR=sc.dur;$('stage').innerHTML=SCN[sc.id].svg();}
+function render(t){SCN[SC.id].up(t);
+ let cur=null;SC.sents.forEach((l,i)=>{const nx=i<SC.sents.length-1?SC.sents[i+1].start:1e9;if((t>=l.start-0.05||i==0)&&t<nx-0.02)cur=l});
+ const cap=$('cap');if(!cur){cap.innerHTML='';return}
+ const words=cur.cap.split(' ');const p=cl((t-cur.start)/(cur.end-cur.start));const tot=cur.cap.length;let acc=0;
+ cap.innerHTML='<span>'+words.map(w=>{acc+=w.length+1;return acc/tot<=p+0.03?'<b>'+w+'</b>':w}).join(' ')+'</span>';}
+</script></body></html>
