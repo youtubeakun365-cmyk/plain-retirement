@@ -1,0 +1,108 @@
+[
+ {
+  "id": "hook",
+  "type": "A",
+  "text": [
+   "Zero dollars for Medicare Part A.",
+   "Even if you never worked."
+  ],
+  "dur": 4.9,
+  "g0": 0,
+  "sents": [
+   {
+    "text": "Zero dollars for Medicare Part A.",
+    "cap": "$0 for Medicare Part A.",
+    "start": 0.04,
+    "end": 2.451
+   },
+   {
+    "text": "Even if you never worked.",
+    "cap": "Even if you never worked.",
+    "start": 2.751,
+    "end": 4.265
+   }
+  ]
+ },
+ {
+  "id": "rule",
+  "type": "A",
+  "text": [
+   "Part A is free if you or your spouse worked about ten years and paid Medicare taxes."
+  ],
+  "dur": 6.266666666666667,
+  "g0": 4.9,
+  "sents": [
+   {
+    "text": "Part A is free if you or your spouse worked about ten years and paid Medicare taxes.",
+    "cap": "Part A is free if you or your spouse worked about 10 years and paid Medicare taxes.",
+    "start": 0.25,
+    "end": 5.626
+   }
+  ]
+ },
+ {
+  "id": "spouse",
+  "type": "A",
+  "text": [
+   "To use your spouse's record, you must be sixty-five, married at least one year, and your spouse must be at least sixty-two."
+  ],
+  "dur": 8.066666666666666,
+  "g0": 11.166666666666668,
+  "sents": [
+   {
+    "text": "To use your spouse's record, you must be sixty-five, married at least one year, and your spouse must be at least sixty-two.",
+    "cap": "To use your spouse's record, you must be 65, married at least 1 year, and your spouse must be at least 62.",
+    "start": 0.25,
+    "end": 7.418
+   }
+  ]
+ },
+ {
+  "id": "other",
+  "type": "A",
+  "text": [
+   "Divorced after ten years of marriage, or widowed after nine months?",
+   "You may still qualify, if you haven't remarried."
+  ],
+  "dur": 7.7,
+  "g0": 19.233333333333334,
+  "sents": [
+   {
+    "text": "Divorced after ten years of marriage, or widowed after nine months?",
+    "cap": "Divorced after 10 years of marriage, or widowed after 9 months?",
+    "start": 0.25,
+    "end": 4.154
+   },
+   {
+    "text": "You may still qualify, if you haven't remarried.",
+    "cap": "You may still qualify, if you haven't remarried.",
+    "start": 4.454,
+    "end": 7.035
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "type": "A",
+  "text": [
+   "Follow for one Medicare rule every week.",
+   "And remember:"
+  ],
+  "dur": 4.5,
+  "g0": 26.933333333333334,
+  "sents": [
+   {
+    "text": "Follow for one Medicare rule every week.",
+    "cap": "Follow for one Medicare rule every week.",
+    "start": 0.25,
+    "end": 2.725
+   },
+   {
+    "text": "And remember:",
+    "cap": "And remember:",
+    "start": 3.025,
+    "end": 4.006
+   }
+  ]
+ }
+]
